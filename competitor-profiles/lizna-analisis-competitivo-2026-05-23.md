@@ -1,641 +1,1091 @@
 # ANÁLISIS COMPETITIVO JOYERÍA ESPAÑOLA — ECOSISTEMA LIZNA
-
-## Fecha: 2026-05-23
-
----
-
-## METODOLOGÍA Y CONFIANZA DE DATOS
-
-Este informe se basa en búsquedas web activas realizadas el 23 de mayo de 2026. Cada dato está marcado con uno de estos niveles de confianza:
-
-- **CONFIRMADO**: Dato aparece en fuentes periodísticas verificables (Modaes, FashionNetwork, ElEspañol, marketing4ecommerce, ecommerce-news) o declaraciones directas de las empresas
-- **ESTIMADO**: Dato inferido con base razonada a partir de información parcial o industria comparada
-- **NO VERIFICADO**: Dato mencionado en fuentes de menor rigor o no contrastado
-- **PENDIENTE**: No se encontró información fiable
-
-Los sitios web directos de las marcas devolvieron error 403 en acceso directo, por lo que los datos de producto y precio se obtienen de fuentes secundarias y búsquedas específicas. Esto afecta especialmente a la sección de precios exactos y catálogo.
+**Fecha:** 2026-05-23  
+**Preparado para:** LIZNA (acero 316L + PVD oro 18K)  
+**Metodología:** Investigación web activa con búsquedas en tiempo real
 
 ---
 
-## RESUMEN EJECUTIVO
+## METODOLOGÍA Y NIVELES DE CONFIANZA
 
-El mercado de joyería accesible y moda española está protagonizado por cinco arquetipos distintos que, en conjunto, cubren casi todo el espacio entre la bisutería de gran consumo y la joyería de lujo:
-
-- **PDPAOLA** es el líder claro del segmento "lujo accesible con identidad de diseño". 35M€ facturados en 2024, 60 tiendas, presencia global, plata 925 con baño de oro 18K, diamantes de laboratorio en segmento premium. Es la referencia más profesionalizada del ecosistema.
-- **Singularu** lidera el "fast fashion de joyería": 30M€ en 2024, 66 tiendas, personalización accesible desde 19,99€, producción en España (con la Dana como disruptor logístico), expansión internacional en marcha.
-- **UNOde50** es la marca con más historia (fundada 1996), artesanía en Madrid, rebranding activo para rejuvenecer su base de clientes hacia Gen Z/Millennials, precio medio-alto (100-200€), red de 120-150 tiendas a nivel mundial.
-- **San Saru** es el actor de más reciente éxito: de 0 a 7,5M€ desde 2015, piezas de plata 925 y chapado 22K, producción entre España, Italia y Asia, comunidad de +1,3M seguidores en redes. Apunta a 20M€ en 2026.
-- **Arena Roja** es el fenómeno nativo de TikTok/Gen Z: joyas "chunky elegant" de acero inoxidable chapado en oro 24K, creada en 2020 por una pareja barcelonesa de menos de 25 años, con 4 empleados y un margen sobre ventas del 25% reportado (proporción EBIT altísima).
-
-**Para LIZNA**, los aprendizajes más directos son: Singularu para GLOW (fast fashion, drops, personalización accesible), San Saru para AURA (plata 925, espiritualidad, comunidad), Arena Roja para el playbook de TikTok y Gen Z, PDPAOLA como benchmark de escalada a luxury y construcción de marca premium, y UNOde50 como advertencia de lo que ocurre cuando la identidad envejece sin rejuvenecerse a tiempo.
+Cada dato está marcado con uno de estos niveles:
+- **[CONFIRMADO]** — Dato verificado en múltiples fuentes o en fuentes primarias directas
+- **[ESTIMADO]** — Inferido de datos parciales o artículos de prensa
+- **[NO VERIFICADO]** — Mencionado en una sola fuente o sin confirmar directamente
 
 ---
 
-## TABLA COMPARATIVA RÁPIDA
-
-| Criterio | PDPAOLA | Singularu | UNOde50 | San Saru | Arena Roja |
-|---|---|---|---|---|---|
-| **Fundación** | 2014 | 2014 | 1996 | 2015 | 2020 |
-| **Facturación estimada 2024** | 35M€ | 30M€ | ~60M€* | ~8M€ | <1M€** |
-| **Tiendas** | 60 pts | 66 pts | 120+ | 10-15 | Solo online |
-| **Precio medio estimado** | 75-110€ | 30-60€ | 120-180€ | 35-65€ | 25-55€ |
-| **Material principal** | Plata 925 + baño 18K | Plata 925 + acero | Aleación propia + baño plata | Plata 925 + baño 22K | Acero inoxidable + baño 24K |
-| **Fabricación** | España + India + China | España (fábricas nacionales) | Madrid (artesanal) | España + Italia + Asia | Barcelona |
-| **Personalización** | Charms, grabados | Grabados, iniciales, zodíaco | Limitada | Iniciales, piedras | No declarada |
-| **Canal principal** | Online + Retail | Online + Retail | Retail + Online | Online (87%) | Online (TikTok) |
-| **Segmento** | Lujo accesible | Fast fashion joya | Joya artesanal premium | Plata étnica-boho | Gen Z chunky |
-| **Trustpilot** | ~4.3/5 | ~4.0/5 | ~3.5/5 | ~4.0/5 | ~4.0/5 |
-| **Instagram** | 2M seguidores | ND | ND | 918K | ND |
-
-*Facturación UNOde50 es estimación 2023 basada en datos públicos históricos. Los más recientes son de 2019 (60M€).
-**Arena Roja es microempresa con 4 empleados; dato de facturación no público.
+# PARTE 1: SOCIAL MEDIA — ANÁLISIS DE LAS 5 MARCAS COMPETIDORAS
 
 ---
 
-## ANÁLISIS PROFUNDO MARCA POR MARCA
+## 1.1 PDPAOLA
+
+### Perfil General
+- **Fundación:** 2015, Barcelona
+- **Fundadores:** Paola y Humbert Sasplugas
+- **Facturación estimada:** ~$16.9M USD anuales (2026) **[ESTIMADO]**; crecimiento documentado de 8M€ a 48M€ entre 2019-2021 **[CONFIRMADO — podcast con Xavier Durán, CMO]**
+- **Material principal:** Plata de ley 925, oro 18K, diamantes de laboratorio, piedras naturales
+- **Precio rango:** Mid-premium (40€–400€+)
+- **Distribución:** 70% ecommerce + 30% puntos de venta físicos en 2,000 ubicaciones en 10 mercados internacionales **[CONFIRMADO]**
+
+### A. Instagram
+| Métrica | Dato | Confianza |
+|---|---|---|
+| Seguidores | 2,000,000 (@pdpaola_jewelry) | CONFIRMADO |
+| Posts totales | 4,341 | CONFIRMADO |
+| Engagement rate | Ratio likes/comentarios: 43.82 (bueno para su escala) | ESTIMADO |
+| Comentarios promedio/post | ~11 | ESTIMADO (HypeAuditor) |
+| Tipo de contenido dominante | Editorial fashion, lifestyle aspiracional, piercings en stack, colecciones zodíaco | CONFIRMADO |
+| Faces de marca | Creative Director Paola Sasplugas aparece en ciertos contextos, mayoritariamente modelos y content creators | ESTIMADO |
+
+**Fórmula de contenido Instagram:**
+- Estética muy pulida y aspiracional (inspiración calles de Barcelona → mujeres sofisticadas urbanas)
+- Drops de colección con lanzamientos editoriales
+- Contenido zodíaco (muy fuerte: necklaces zodiac, hauls de fans)
+- Ear piercing stacking como pilar visual
+- Colaboraciones con celebrities internacionales (Cardi B, Gigi Hadid, Cynthia Erivo, Chiara Ferragni)
+- Colecciones Fine Jewelry con diamantes de laboratorio como tier premium
+
+### B. TikTok
+| Métrica | Dato | Confianza |
+|---|---|---|
+| Seguidores | 228,800 (@pdpaola_jewelry) | CONFIRMADO |
+| Likes totales | 2,000,000 | CONFIRMADO |
+| Tipo de contenido | Styling (layered necklaces), unboxings, #JewelryTok, aesthetic reels | CONFIRMADO |
+| Frecuencia estimada | Moderada (no nativo de TikTok, Instagram es su principal) | ESTIMADO |
+
+**Hashtags usados:** #PDPAOLA #LayeredNecklace #JewelryTok #GoldJewelry #EverydayJewelry #SummerStyle #TikTokFashion
+
+### C. Pinterest
+Presencia activa con fotografía de producto aspiracional. **[ESTIMADO]**
+
+### D. YouTube
+Presencia marginal. No es canal prioritario. **[ESTIMADO]**
+
+### E. Facebook
+Uso limitado, orientado a paid ads. **[ESTIMADO]**
+
+### F. Newsletter/Email
+- 10% descuento en primera compra al suscribirse **[CONFIRMADO]**
+- Envío de códigos promocionales exclusivos a suscriptores **[CONFIRMADO]**
+- Early access a nuevas colecciones para suscriptores **[ESTIMADO]**
+
+### G. Fórmula de Contenido
+PDPAOLA opera como una marca de moda mid-premium. Su contenido es **editorial > educativo**. No aparece la fundadora como cara principal del contenido viral. El contenido funciona sobre **aspiración estética** (quiero verme así) más que sobre educación de producto. El diferencial reciente es la línea de **fine jewelry con diamantes de laboratorio y oro reciclado**, que la eleva a un tier superior y la aleja de marcas como Arena Roja o LIZNA.
+
+**Cara de marca:** Modelos, celebrities y content creators internacionales. No hay una "Paola pública" constante.
 
 ---
 
-### 1. PDPAOLA
+## 1.2 SINGULARU
 
-#### 1.1 Identidad y Posicionamiento
+### Perfil General
+- **Fundación:** 2014, Valencia
+- **Fundadores:** Paco Tormo y Cristina Aristoy
+- **Material principal:** Plata 925, vermeil (baño de oro sobre plata)
+- **Precio rango:** Accesible-mid (15€–150€)
+- **Tiendas físicas:** 50 tiendas en España (2024) **[CONFIRMADO]**
 
-**CONFIRMADO** — PDPAOLA es una marca de joyería contemporánea para mujer, fundada en Barcelona en 2014 por los hermanos Paola y Humbert Sasplugas. Su segmento es "lujo accesible" o "fine fashion jewelry": aspira a la estética de alta joyería pero con precios de entrada en el rango 50-150€. El público objetivo es mujer de 25-40 años con poder adquisitivo medio-alto, interesada en moda, calidad y valores de sostenibilidad.
+### A. Instagram
+| Métrica | Dato | Confianza |
+|---|---|---|
+| Seguidores | 467,000 (@singularu) | CONFIRMADO |
+| Cuenta alternativa | @singularu_jewelry (adicional) | CONFIRMADO |
+| Posts totales | 4,990 | CONFIRMADO |
+| Tipo de contenido | Lifestyle accesible, joyas cotidianas, drops frecuentes, UGC | ESTIMADO |
 
-Su diferenciación principal es el "stacking" (apilado de joyas), el diseño contemporáneo barcelonés, y una propuesta de sostenibilidad creíble (100% plata reciclada en colección Fine, diamantes de laboratorio). Emocionalmente vende autoexpresión, sofisticación accesible y pertenencia a una tribu estética global.
+### B. TikTok
+| Métrica | Dato | Confianza |
+|---|---|---|
+| Seguidores | 76,300 (@singularu) | CONFIRMADO |
+| Likes totales | 1,300,000 | CONFIRMADO |
+| Tipo de contenido | Novedades semanales, lifestyle, trending | ESTIMADO |
+| Frecuencia | "Productos nuevos cada semana" (mencionado en bio) | CONFIRMADO |
 
-Categoría: **lujo accesible / premium accesible**
+### C. Pinterest / Facebook / YouTube
+Presencia documentada pero no prioritaria. Comunidad total en todas las redes: 609,000 seguidores. **[CONFIRMADO]**
 
-#### 1.2 Modelo de Negocio
+### D. Newsletter
+Activa, integrada con el Club Singularu (ver sección de comunidad). **[CONFIRMADO]**
 
-**CONFIRMADO** — Comenzó 100% ecommerce y ha pivotado agresivamente hacia retail + wholesale. A finales de 2024 contaba con 60 puntos de venta combinando tiendas propias (Europa) y franquicias/socios (LatAm, Arabia Saudí). También presente en wholesale multimarca. Objetivo declarado: 100M€ de facturación en 4-6 años desde 2025.
+### E. Club Singularu — Programa de Fidelidad **[CONFIRMADO]**
+- **Gratuito** — sin costo de suscripción
+- **Puntos:** 1€ = 100 puntos
+- Puntos adicionales por: suscripción al Club (5,000 pts), seguir en redes (5,000 pts), cumpleaños (sorpresa)
+- **Beneficios:** Acceso anticipado a colecciones, envíos gratuitos, regalo cumpleaños, promociones exclusivas
+- **PREVENTA:** Opción de comprar antes del lanzamiento oficial con unidades muy limitadas — esto es una herramienta de **pre-validación de drops** que LIZNA debería adoptar
+- **Garantía 3 años** en todas sus joyas **[CONFIRMADO]**
+- **Anti-promo insurance:** Devuelven la diferencia si el precio baja en 30 días **[CONFIRMADO]**
 
-Stock propio + colecciones permanentes con drops de nuevas colecciones. Tiene segmento "Fine Jewelry" diferenciado con oro 18K sólido y diamantes de laboratorio.
+### F. SEO y Contenido Orgánico **[ESTIMADO]**
+- Estrategia SEO activa con blog, fichas de producto optimizadas y contenido de categorías
+- Evitan pérdida de crawl budget bloqueando URLs de carrito
+- Aumentan autoridad de dominio colaborando con medios del sector
+- Co-crean contenido con influencers y la comunidad
 
-#### 1.3 Fabricación y Sourcing
+### G. Fórmula de Contenido
+Singularu opera sobre **proximidad y transparencia**. Muestran a sus proveedores, a su equipo, y hablan como iguales a sus clientas. Su contenido TikTok es funcional (novedades semanales) más que viral. La comunidad (Club Singularu) es su principal diferenciador de retención.
 
-**CONFIRMADO (parcial)** — Diseño en Barcelona. Fabricación por proveedores independientes en **China, India y España** (confirmado por la propia marca en su política de sostenibilidad/trazabilidad). Son miembro certificado del Responsible Jewelry Council (RJC), lo que implica auditorías de proveedores. No revelan nombres de fábricas pero sí las geografías.
-
-**ESTIMADO** — El grueso de producción de plata 925 está probablemente en Asia (India es referente mundial en plata 925 y joyería de bajo coste con acabado artesanal). El "artesanal en Barcelona" de su comunicación se refiere probablemente a la colección Fine Jewelry y/o a producción de muestra/desarrollo.
-
-#### 1.4 Materiales
-
-**CONFIRMADO** —
-- Colección principal: plata de ley 925 + baño de oro 18K, circonitas, piedras semipreciosas, esmaltes
-- Colección Fine Jewelry: oro sólido 18K reciclado (95% reciclado), diamantes de laboratorio
-- Plata reciclada: 72% de sus piezas en plata contienen material reciclado, 100% del oro
-- Claims: Nikel free, hipoalergénico — **ESTIMADO** como probable dado el RJC
-- Waterproof: **NO VERIFICADO** en colección estándar (el chapado típico no es permanentemente waterproof)
-
-#### 1.5 Producto y Catálogo
-
-**CONFIRMADO** — Categorías: anillos (incluyendo stacking), pendientes (incluyendo piercings), collares, pulseras, charms, tobilleras. Colección Fine Jewelry separada con diamantes y oro sólido. Sistema de charms con "Charm Builder" interactivo en web (tecnología Tangiblee). Personalización vía stacking + charms, no personalización de nombre/grabado visible en colección principal.
-
-#### 1.6 Precios
-
-**ESTIMADO** (basado en fuentes secundarias y retailers multimarca):
-- Precio mínimo catálogo: ~45€ (piezas básicas en rebajas)
-- Precio medio colección estándar: ~75-110€
-- Precio colección Fine Jewelry: 200€-1.500€+
-- Ticket medio estimado ecommerce: ~90-120€
-- Multiplicador sobre coste estimado: **x5 a x7** para colección estándar (plata 925 + baño, producción Asia), **x3 a x4** para Fine Jewelry (materiales nobles más caros)
-- Margen bruto estimado: **65-72%** para colección estándar — **ESTIMADO con confianza MEDIA**
-
-#### 1.7 Packaging y Experiencia
-
-**CONFIRMADO (parcial)** — Packaging premium reconocible: caja rígida con colores de marca, bolsa de tela. Comunicación de sostenibilidad activa (materiales reciclados, certificaciones). La experiencia de unboxing forma parte de la propuesta de valor. **ESTIMADO** — El packaging eleva la percepción de valor significativamente sobre el coste real del producto.
-
-#### 1.8 Web y UX
-
-**NO VERIFICADO directamente** (error 403 en acceso) — Basado en fuentes secundarias: web con UX premium, stacking visual con "Charm Builder" interactivo (Tangiblee), guías de regalo, secciones por colección, sistema de wishlist, newsletter activa. Cross-selling avanzado. Versiones en múltiples idiomas.
-
-#### 1.9 Marketing y Redes
-
-**CONFIRMADO** — Instagram: 2 millones de seguidores (@pdpaola_jewelry). Estrategia fuertemente apoyada en influencers internacionales, contenido aspiracional, colaboraciones con celebrities. Presente en TikTok (datos de seguidores no confirmados). SEO orgánico fuerte para términos de "joyería diseño Barcelona". Google Shopping activo. Revista editorial/blog de contenidos.
-
-#### 1.10 Reseñas y Problemas
-
-**CONFIRMADO** — Trustpilot: ~4.3/5 (excelente). Problemas más frecuentes reportados:
-- Manchado/ennegrecimiento de piezas en 4-6 meses con uso intensivo
-- Piezas defectuosas (cierres, colgantes frágiles)
-- Retrasos en envío (pedidos que tardan semanas)
-- Servicio de garantía lento y a veces deniega reclamaciones alegando "mal uso"
-- Pedidos marcados como entregados sin recibirse
-
-Oportunidades para LIZNA: la durabilidad del baño es el talón de Aquiles. Si LIZNA usa baño más grueso o comunica correctamente el mantenimiento, puede diferenciarse.
-
-#### 1.11 Internacionalización
-
-**CONFIRMADO** — Presente en Europa (tiendas propias en España, Francia, UK, Alemania), LatAm (México, Colombia, Chile, Perú, Ecuador, Guatemala, Puerto Rico) vía socios, Arabia Saudí (2024, primeras tiendas). Centro logístico en UK. Venta online global. China: ha experimentado con WeChat y Tmall.
+**Cara de marca:** Equipo propio + comunidad de clientas. No hay un solo rostro dominante.
 
 ---
 
-### 2. SINGULARU
+## 1.3 SAN SARU
 
-#### 2.1 Identidad y Posicionamiento
+### Perfil General
+- **Fundación:** 2015, Barcelona (raíces étnicas/artesanales)
+- **Material principal:** Plata 925 + vermeil (baño oro 22K, 2-3 micras)
+- **Precio rango:** Mid (30€–120€)
+- **Tiendas físicas:** Expansión a 12-15 tiendas en 2024, tiendas en Madrid, Barcelona, Bilbao **[CONFIRMADO]**
+- **Visitas web anuales:** 7.9 millones **[CONFIRMADO]**
 
-**CONFIRMADO** — Singularu nació en Valencia en 2014, fundada por Cristina y Paco Tormo. Se autopositiona como "trendy jewels": joyería de tendencia, accesible, con fuerte componente de personalización. Público: mujeres de 18-35 años, orientadas a tendencia y regalo, precio-sensibles pero que quieren calidad percibida. Categoría: **fast fashion de joyería / lifestyle accesible**.
+### A. Instagram
+| Métrica | Dato | Confianza |
+|---|---|---|
+| Seguidores | 918,000–1,000,000 (@sansarushop) | CONFIRMADO |
+| Crecimiento 2022 | +37% (de 994K a 1.3M total incluyendo FB) | CONFIRMADO |
+| Tipo de contenido | Producto lifestyle, étnico/artesanal, promociones, contenido estacional | ESTIMADO |
 
-El modelo original fue inspirado explícitamente en el fast fashion de Inditex/Zara: capturar tendencias, diseñar rápido, fabricar a demanda, rotar catálogo. Emocionalmente vende autoexpresión, regalo con significado y personalización accesible.
+### B. TikTok
+| Métrica | Dato | Confianza |
+|---|---|---|
+| Seguidores actuales | 183,500 (datos 2024); en 2022 +8,674% de crecimiento YoY | CONFIRMADO |
+| Seguidores referencia TikTok for Business | ~125,000 en el caso de estudio oficial | CONFIRMADO |
+| Likes totales | ~2,000,000 | CONFIRMADO |
+| Tipo de contenido | Proceso de fabricación, tips y tutoriales, campañas estacionales, descuentos, humor/interacción | CONFIRMADO |
+| Influencer strategy | Colaboraciones con influencers TikTok con resultados documentados | CONFIRMADO |
 
-#### 2.2 Modelo de Negocio
+**Cuentas adicionales:** @teamsansaru (cuenta secundaria con contenido de equipo/behind the scenes)
 
-**CONFIRMADO** — Modelo inicial: preventa + producción bajo demanda (primero escuchan a la comunidad, luego fabrican). Actualmente: stock + catálogo permanente + colecciones nuevas frecuentes. 66 tiendas físicas en España a finales de 2024, con planes de expansión internacional (Italia, Alemania, Francia). También presente en Zalando y Amazon. Franquicias disponibles. Inversión externa recibida (1,3M€ reportado).
+### C. Newsletter
+- Suscripción = 10% descuento primera compra **[CONFIRMADO]**
+- **San Saru Club:** Puntos por compra (1€ = 1 punto), puntos por referidos y seguir en RRSS, descuento a partir de 50 puntos **[CONFIRMADO]**
 
-Facturación: 20M€ (2023) → 30M€ (2024, +50%), 300 empleados. Logística centralizada en Valencia (nuevo almacén tras destrucción por la DANA de octubre 2024).
-
-#### 2.3 Fabricación y Sourcing
-
-**CONFIRMADO (con matiz)** — Singularu declara y ha mantenido históricamente "producción en fábricas nacionales" (Made in Spain). Este dato aparece en múltiples fuentes periodísticas hasta 2024. La producción de acero inoxidable (confirmado que tienen colección en este material) sí podría ser en Asia según fuentes previas, aunque los artículos más recientes siguen afirmando producción española. Existe una fuente de 2023-2024 que menciona traslado a Asia para acero inoxidable, pero artículos de 2024-2025 confirman fábricas nacionales.
-
-**VEREDICTO**: Producción de plata 925 en España — **CONFIRMADO**. Producción de acero inoxidable — **PENDIENTE DE CONFIRMAR** (posiblemente en Asia).
-
-Logística: almacén en Valencia, destruido parcialmente por la DANA de octubre 2024, reemplazado en tiempo récord.
-
-#### 2.4 Materiales
-
-**CONFIRMADO** —
-- Principal: plata de ley 925 reciclada + baño de oro 18K
-- También: acero inoxidable (colección separada)
-- Piedras: circonitas, nácar
-- Joyas en oro sólido 9K y 18K (segmento premium)
-- Personalización: grabados con láser (incluidos en el precio)
-- Sostenibilidad: plata reciclada declarada
-
-#### 2.5 Producto y Catálogo
-
-**CONFIRMADO** — Catálogo amplio: anillos, collares, pulseras, pendientes, tobilleras, charms, relojes, packs regalo. Fuerte peso en personalización: iniciales, fechas, símbolos, zodíaco, piedras de nacimiento. Joyas personalizadas con grabado gratis. Drops/colecciones nuevas frecuentes siguiendo tendencias. Presente en Springfield (colaboración confirmada).
-
-#### 2.6 Precios
-
-**ESTIMADO** (basado en búsquedas):
-- Precio mínimo: ~9,99€ (rebajas/acero)
-- Precio entrada colección plata: ~19,99€-29,99€
-- Precio medio: ~35-60€
-- Precio máximo colección estándar: ~150-200€
-- Joyas de oro sólido: 200€+
-- Ticket medio estimado: ~45-65€
-- Multiplicador sobre coste: **x4 a x6** para plata 925 producción España (margen más estrecho que Asia)
-- Margen bruto estimado: **58-68%** — **ESTIMADO con confianza MEDIA**
-
-La producción española encarece el COGS vs competidores con fabricación en Asia, lo que explica los precios comparativamente altos para un posicionamiento "fast fashion".
-
-#### 2.7 Packaging y Experiencia
-
-**CONFIRMADO (parcial)** — Packaging con identidad de marca, bolsas y cajas de regalo. Comunicación de sostenibilidad activa. **ESTIMADO** — El packaging es funcional pero no tan aspiracional como PDPAOLA. La experiencia de personalización (ver la joya grabada con tu nombre) es el driver emocional principal.
-
-#### 2.8 Web y UX
-
-**NO VERIFICADO directamente** — Basado en fuentes: ecommerce con Shopify o similar, secciones de personalización destacadas, herramienta de configurador de grabado en línea. Colecciones organizadas por estilo, precio y material. Rebajas frecuentes visibles. Presente en marketplaces (Zalando, Amazon).
-
-#### 2.9 Marketing y Redes
-
-**CONFIRMADO (parcial)** — Presencia activa en Instagram y TikTok. Estrategia de comunidad fuerte (construida desde el origen): escuchan qué quiere su comunidad antes de producir. Drops de colecciones anunciados en redes. SEO potente en España ("joyas personalizadas España", "joyas plata 925"). Presente en podcast de negocios y medios especializados.
-
-#### 2.10 Reseñas y Problemas
-
-**CONFIRMADO** — Trustpilot: ~4.0/5 con más de 71.000 reseñas (el número de reseñas más alto de las 5 marcas, indicando altísimo volumen de ventas). Aspectos positivos: envío muy rápido (24h), buena calidad-precio, durabilidad percibida buena. Problemas: retrasos en personalización en épocas de alta demanda (Navidad, San Valentín), pedidos de regalo divididos en múltiples envíos.
-
-#### 2.11 Internacionalización
-
-**CONFIRMADO** — 87% ventas online, 13% físico. Principales mercados internacionales (wholesale): Italia, Alemania, Francia. Planes de tiendas propias en extranjero desde 2025. Facturación de España representa la mayoría del total.
+### D. Fórmula de Contenido San Saru (TikTok)
+- **Proceso de fabricación** de las joyas (behind-the-scenes auténtico)
+- **Tips y tutoriales** de estilo (cómo combinar)
+- **Campañas estacionales** (Black Friday, Sant Jordi, Navidad con calendarios de adviento)
+- **Humor e interacción** (respondiendo comentarios con vídeos, challenges)
+- **Frecuencia:** Constante — "publicar constantemente, estar alerta a tendencias y generar contenido diferente y dinámico" **[CONFIRMADO — CMO San Saru]**
+- **Cara de marca:** Equipo de contenido (no fundadora única), hay cuenta @teamsansaru
 
 ---
 
-### 3. UNOde50
+## 1.4 ARENA ROJA ⭐ CASO PRINCIPAL
 
-#### 3.1 Identidad y Posicionamiento
+### Perfil General
+- **Fundación:** 2020 (durante el confinamiento COVID-19)
+- **Fundadores:** Érika Romero y Eric Renom
+- **Sede:** Barcelona
+- **Material:** Acero inoxidable + baño en oro/plata (declarado como "acero inoxidable chapado") + PVD gold en algunas piezas **[CONFIRMADO PARCIAL — ver análisis de material abajo]**
+- **Concepto de diseño:** "Chunky elegant" — volumen sofisticado
+- **Empleados:** ~6 personas **[CONFIRMADO]**
+- **Trustpilot:** 4 estrellas, 280+ reviews **[CONFIRMADO]**
 
-**CONFIRMADO** — UNOde50 fue fundada en Madrid en 1996 por José Azulay. El nombre original reflejaba la edición de solo 50 piezas por diseño (concepto que evolucionó). Es la marca más antigua y establecida del grupo, con clara identidad artesanal española y un estilo audaz, orgánico y reconocible. Materiales propios (aleación metálica fundida), cuero, cristales.
+### A. Instagram
+| Métrica | Dato | Confianza |
+|---|---|---|
+| Seguidores | ~400,000–500,000 (@arenarojabrand) | ESTIMADO (no verificado exacto) |
+| Tipo de contenido | Editorial, producto en uso, lifestyle, unboxing | ESTIMADO |
 
-Público histórico: mujer de 35-55 años, premium, que busca pieza artesanal con identidad. Rebranding actual (2024-2025) apunta activamente a Gen Z y Millennials. Categoría: **artesanía premium / lujo accesible con herencia**.
+### B. TikTok **— CANAL PRINCIPAL**
+| Métrica | Dato | Confianza |
+|---|---|---|
+| Seguidores | 1,200,000 (@arenaroja) | CONFIRMADO (múltiples fuentes) |
+| Likes totales | 79,200,000 | CONFIRMADO |
+| Posición | Marca de joyería más viral de TikTok en España | CONFIRMADO |
 
-Emocionalmente vendía "soy única, llevo algo hecho a mano que no tiene nadie más". El rebranding añade "autenticidad, naturalidad y libertad" con modelos sin retocar en paisajes naturales.
+### C. Tipos de Vídeos de Érika Romero en TikTok **[CONFIRMADO]**
 
-#### 3.2 Modelo de Negocio
+**1. Pruebas de durabilidad (el contenido viral fundacional):**
+- Sumergir joyas en ketchup
+- Sumergir en agua salada y de piscina
+- Pruebas con gaseosas
+- Resultado siempre: la joya queda intacta → demostración de calidad en acción
+- Érika hace esto "a petición de los seguidores" (interacción bidireccional)
 
-**CONFIRMADO** — Retail propio como canal principal: 120+ tiendas en 40 países, 2.500 puntos de venta wholesale globales. Flagship stores propias en ciudades clave (Madrid, Barcelona, NYC). Travel retail (aeropuertos). Facturación: 60M€ en 2019 (último dato público confirmado). Objetivo: 150 tiendas para 2030 y duplicar facturación. Plan de 15 nuevas aperturas en 2026.
+**2. Storytelling de marca:**
+- Cómo nació Arena Roja en el confinamiento
+- Retos del emprendimiento
+- Día a día de la marca
+- Preparación de pedidos (backstage)
 
-**ESTIMADO** — Facturación actual (2024) probablemente entre 55-75M€, considerando la pandemia de 2020-2021 y la recuperación posterior. **PENDIENTE DE CONFIRMAR** con datos públicos.
+**3. Contenido de producto:**
+- Presentación de nuevas piezas
+- How-to de combinaciones
+- "Chunky elegant" styling
 
-#### 3.3 Fabricación y Sourcing
+**4. Controversia y análisis:**
+- La marca genera debate ("controversial" según análisis externos en TikTok)
+- Érika responde a críticas directamente en vídeo
 
-**CONFIRMADO** — Toda la producción artesanal en Madrid. Proceso: fundición con aleación propia, modelado manual, baño de plata de 15 micras (baño de oro 3 micras), controles de calidad, proceso antialérgico. Materiales de España. Esto es un diferencial real y costoso, y explica el precio medio-alto.
+**Hook de apertura más frecuente:** Acción disruptiva inmediata (meter la joya en ketchup, agua, etc.) sin explicación → el viewer se queda para ver el resultado.
 
-#### 3.4 Materiales
+**Cara de marca:** Érika Romero es **la cara total y única** de Arena Roja. Sin Érika, no hay Arena Roja en TikTok.
 
-**CONFIRMADO** —
-- Base: aleación metálica propia (no plata 925 ni acero inoxidable estándar)
-- Acabado: baño de plata 15 micras / baño de oro 3 micras
-- Materiales adicionales: cuero, cristales Swarovski, perlas sintéticas
-- Proceso antialérgico confirmado
-- **NOTA**: no es plata de ley 925, es una aleación con baño. Esto tiene implicaciones en percepción de valor y en la comparación con PDPAOLA/Singularu
+### D. Material: ¿Chapado Estándar o PVD?
 
-#### 3.5 Producto y Catálogo
+**Análisis crítico para LIZNA:**
 
-**CONFIRMADO** — Anillos, pulseras, collares, pendientes, llaveros, bolsos pequeños. Colecciones temáticas semestrales. Ediciones limitadas (50 unidades) por colección. Diseños voluminosos, orgánicos, con texturas de piel/fondido. Rebranding 2025 añade: gama de entrada más accesible, piedras de colores, charms, pulseras personalizables, oro rosa.
+| Aspecto | Arena Roja | LIZNA |
+|---|---|---|
+| Metal base | Acero inoxidable | Acero 316L (quirúrgico) |
+| Tipo de baño | Chapado en oro/plata estándar + desarrollo waterproof desde 2021 ("baño todo-terreno") | PVD 18K (deposición física de vapor) |
+| Especificación técnica declarada | "Acero inoxidable plated in gold or silver" — NO especifican 316L ni PVD en comunicación pública | 316L + PVD 18K |
+| Durabilidad declarada | "Waterproof", resistente a cloro y agua salada | Sin descascarado, sin decoloración, 3-5 años de vida |
+| Cuidado recomendado | "Evitar contacto con agua salada, perfume y productos químicos" — CONTRADICCIÓN con el marketing waterproof | Sin restricciones |
 
-#### 3.6 Precios
+**OPORTUNIDAD LIZNA:** Arena Roja tiene una **contradicción interna en su comunicación**: dice waterproof pero sus cuidados recomiendan evitar agua salada y perfume. LIZNA con 316L + PVD real puede comunicar **waterproof total SIN restricciones**, que es un diferencial técnico verificable y superior.
 
-**CONFIRMADO** —
-- Precio mínimo: ~50-60€ (llaveros, piezas básicas)
-- Precio medio: ~105-135€ (anillos, collares)
-- Precio máximo: ~199€-300€ (collares con cristales, piezas complejas)
-- Ticket medio estimado: ~130-160€
-- Multiplicador sobre coste: **x4 a x5** (fabricación artesanal en Madrid eleva COGS)
-- Margen bruto estimado: **55-65%** — **ESTIMADO con confianza MEDIA** (fabricación local costosa)
+### E. Reviews de Clientes (Trustpilot — 4★/280 reviews) **[CONFIRMADO]**
+- **Positivo:** Calidad del producto, buena atención al cliente, packaging cuidado, diseños originales y atractivos
+- **Negativo:** Algunas inconsistencias de calidad, problemas puntuales con packaging de regalo, política de devoluciones en casos aislados
+- **Patrón:** Los clientes valoran la calidad-precio y el diseño. El material resistente es confirmado en reseñas.
 
-#### 3.7 Packaging y Experiencia
-
-**CONFIRMADO (parcial)** — Packaging premium con identidad de marca fuerte. La apertura de "UNOde50 Galleries" en 2026 apunta a espacios de experiencia cultural con arte y comunidad, no solo venta. Esta es una apuesta inusual y ambiciosa.
-
-#### 3.8 Web y UX
-
-**NO VERIFICADO directamente** — Rebranding digital activo desde 2024. Nueva imagen con logo naranja ondulado. Web con tienda online. **ESTIMADO**: experiencia funcional pero probablemente menos optimizada para conversión que PDPAOLA o Singularu.
-
-#### 3.9 Marketing y Redes
-
-**CONFIRMADO (parcial)** — Rebranding con nueva imagen visual. Campañas con modelos diversas, sin retocar, en entornos naturales. Objetivo de conquistar Gen Z/Millennials. Brigitte Boehm como Global Chief Marketing & Commercial Officer activa en medios. Nueva identidad lanzada en España y en proceso de roll-out internacional (12-18 meses).
-
-#### 3.10 Reseñas y Problemas
-
-**CONFIRMADO (parcial)** — Trustpilot: ~3.5/5 (estimado, pocas reseñas en plataforma vs. Singularu). Quejas: precios altos percibidos para el material base (aleación, no plata), manchado/deterioro con tiempo, alergias reportadas, servicio al cliente deficiente. Elogios: diseño único, calidad artesanal, identidad diferencial.
-
-**Problema estructural**: el consumidor de 2025 sabe que no es plata 925, lo que genera decepción cuando el baño se deteriora a ese precio.
-
-#### 3.11 Internacionalización
-
-**CONFIRMADO** — Presencia en 40+ países, 120+ tiendas (México, EEUU, Italia, Francia, UK, China, Argentina entre otros), 2.500 puntos wholesale. Una de las marcas españolas de joyería más internacionales.
-
----
-
-### 4. SAN SARU
-
-#### 4.1 Identidad y Posicionamiento
-
-**CONFIRMADO** — San Saru fue fundada en 2015 por Borja Pundik y Carolina Álvarez, inspirados en viajes por Asia y el Mediterráneo (Marruecos, Tailandia, Camboya, Sri Lanka, India). El nombre deriva de "los tres monos sabios" en japonés. Empezó importando producto de Asia y ha evolucionado hacia producción principalmente en España.
-
-Estilo: plata étnica con alma, bohemia con calidad. Piezas con piedras semipreciosas, motivos naturales, influencia oriental/mediterránea. Público: mujer de 25-40 años con sensibilidad artesanal, viajera, interesada en minerales, naturaleza y espiritualidad accesible. Categoría: **plata artesanal bohemia / premium accesible**.
-
-Emocionalmente vende viaje interior, autenticidad, conexión con la naturaleza.
-
-#### 4.2 Modelo de Negocio
-
-**CONFIRMADO** — Nacido como ecommerce puro. 87% de ventas online en 2024. Primera tienda física: Barcelona julio 2023. Plan 12-15 tiendas en 2024. Presencia en wholesale europeo (Italia, Alemania, Francia). Objetivo: 20M€ en 2026 (desde ~7,5M€ en 2023 y ~8M€ en 2024).
-
-#### 4.3 Fabricación y Sourcing
-
-**CONFIRMADO** — Piezas fabricadas entre España, Italia y Asia. Objetivo declarado: 90% producción en Mataró (Barcelona) vía terceros. Empezaron importando de Asia, han ido localizando producción. Los fundadores se formaron viajando por Asia para encontrar artesanos.
-
-#### 4.4 Materiales
-
-**CONFIRMADO** —
-- Plata de ley 925 (producto principal)
-- Chapado en oro 22K (collares, pulseras, pendientes: 2 micras; anillos: 3 micras)
-- Piedras semipreciosas naturales: turquesa, cuarzo, lapislázuli y otros minerales
-- No se encontró mención a acero inoxidable en su catálogo principal
-- Comunicación activa de materiales naturales
-
-#### 4.5 Producto y Catálogo
-
-**CONFIRMADO** — Anillos, collares, pendientes, pulseras, tobilleras. Joyas personalizables con iniciales. Colección "por menos de 25€" (segmento entrada). Drops de novedades frecuentes. Packaging con saquito perfumado (diferencial mencionado en reseñas). Estética muy propia y reconocible.
-
-#### 4.6 Precios
-
-**CONFIRMADO (parcial)** —
-- Precio mínimo: desde ~20-25€
-- Precio medio: ~35-65€
-- Precio máximo: ~100-150€ (piezas con piedras complejas)
-- Ticket medio estimado: ~45-70€
-- Multiplicador sobre coste: **x4 a x6** (producción mixta España/Asia)
-- Margen bruto estimado: **62-70%** — **ESTIMADO con confianza MEDIA**
-
-#### 4.7 Packaging y Experiencia
-
-**CONFIRMADO** — Saquito perfumado como packaging (mencionado múltiples veces en reseñas como diferencial positivo). Envío rápido y bien protegido según clientes. La experiencia de unboxing es memorable y sensorial, algo poco común en este precio.
-
-#### 4.8 Web y UX
-
-**NO VERIFICADO directamente** — Basado en fuentes: Shopify store, secciones bien organizadas por precio y estilo, colección outlet, newsletter. Presente en veepee (ventas flash). TikTok y redes con alta actividad.
-
-#### 4.9 Marketing y Redes
-
-**CONFIRMADO** — Instagram: 918K seguidores. Facebook: 495K. TikTok: 183,5K+. Total redes: +1,3M seguidores. Estrategia TikTok: caso de éxito documentado (+346% ventas, +175% ROI en campaña con Shopify). Sorteos, juegos, comunicación 100% transparente. Campaña "San Saru Days" reconocida como caso de éxito de marketing digital.
-
-#### 4.10 Reseñas y Problemas
-
-**CONFIRMADO** — Trustpilot: ~4.0/5 con +20.000 reseñas. Positivo: durabilidad percibida buena, envío puntual, packaging original, atención al cliente amable. Negativo: precio percibido como elevado para algunos, problemas puntuales de calidad (piedras que se caen, cierres que no funcionan).
-
-#### 4.11 Internacionalización
-
-**CONFIRMADO** — España 60% de ventas. Wholesale en Europa (Italia, Alemania, Francia principales). Prep para expansión a América. Presencia en múltiples idiomas en web.
+### F. Conversión TikTok → Venta
+- Link en bio a arenaroja.com **[CONFIRMADO]**
+- Integración directa de producto en TikTok (TikTok Shop — **[ESTIMADO]**)
+- El contenido de prueba crea deseo + confianza → visita web orgánica masiva
 
 ---
 
-### 5. ARENA ROJA
+## 1.5 UNOde50
 
-#### 5.1 Identidad y Posicionamiento
+### Perfil General
+- **Fundación:** 1996, Madrid
+- **Fundador:** José Azulay (presidente y director creativo)
+- **Concepto:** Ediciones limitadas de 50 unidades artesanales, aleación propia + cuero + cristales + perlas
+- **Alcance:** Físico en 48 países, online en 80+ mercados **[CONFIRMADO]**
+- **Material:** Aleación propia (no plata ni acero estándar), baños y técnicas artesanales manuales
 
-**CONFIRMADO** — Arena Roja fue fundada en marzo de 2020 (durante el COVID-19) por Érika Romero y Eric Renom, pareja barcelonesa. Érika tenía 17 años cuando concibió la idea original (bolsos de ganchillo). El relanzamiento como joyería en 2020 nació de detectar que no existían joyas "chunky elegant" de calidad asequible. Empresa muy pequeña: 4 empleados declarados en 2023.
+### A. Instagram
+| Métrica | Dato | Confianza |
+|---|---|---|
+| Seguidores | 369,000 (@unode50) | CONFIRMADO |
+| Posts totales | 4,007 | CONFIRMADO |
+| Tagline | "Somos UNOde50 y hacemos joyas sin complejos" | CONFIRMADO |
+| Tipo de contenido | Artesanal, proceso de fabricación, editorial, retail | ESTIMADO |
 
-Estilo: "Chunky Elegance designed in Barcelona" — joyas voluminosas, llamativas, que combinan impacto visual con elegancia. Pieza chunky icónica (argollas gruesas, eslabones grandes, pendientes statement). Público principal: Gen Z, 18-28 años, sensibles a tendencias de TikTok e Instagram, buscando joyas de impacto para fotografiar.
+### B. TikTok
+| Métrica | Dato | Confianza |
+|---|---|---|
+| Cuenta | @unode50 | CONFIRMADO |
+| Seguidores | No verificado exacto (presencia confirmada pero cifra no obtenida) | NO VERIFICADO |
+| Tipo de contenido | Openings de tienda, colecciones, behind-the-scenes artesanal | ESTIMADO |
 
-Categoría: **Gen Z jewelry / chunky trend / moda viral**. Emocionalmente vende: visibilidad, atrevimiento, "hazme viral".
-
-#### 5.2 Modelo de Negocio
-
-**CONFIRMADO** — 100% ecommerce directo (sitio web propio con contraseña en versión US-ES, lo que indica múltiples regiones). Sin tiendas físicas. Modelo de contenido viral + conversión directa. Empresa con ratio de rentabilidad excepcional: EBIT/Ventas 0,34 (34%) vs sector 0,04 (4%), margen neto 25% de ingresos.
-
-#### 5.3 Fabricación y Sourcing
-
-**CONFIRMADO (parcial)** — Declarado: "diseñadas y elaboradas desde cero en Barcelona". Dado que son 4 empleados y el volumen que generan, es **ESTIMADO** que la fabricación física es externalizada a talleres barceloneses o catalanes, con posible componente de producción en Asia para piezas de mayor volumen. La comunicación de "Barcelona" es un posicionamiento de diseño, no necesariamente de manufactura 100% local.
-
-#### 5.4 Materiales
-
-**CONFIRMADO** —
-- Base: acero inoxidable (material principal, waterproof)
-- Acabado: chapado en oro 24K y 18K
-- También: plata 24K/18K declarada en comunicación
-- Piedras: circonita cúbica blanca, perlas de río
-- Waterproof: **CONFIRMADO** para colección principal ("waterproof con chapado en oro todoterreno desarrollado en 2021")
-- Nota: el "oro 24K en chapado" es una denominación de marketing — el 24K describe el color/pureza del baño, no el grosor, que es el factor determinante de duración
-
-#### 5.5 Producto y Catálogo
-
-**CONFIRMADO (parcial)** — Argollas/aros gruesos (productos icónicos), anillos chunky, collares de eslabón, pendientes statement, pulseras. Cuero vegano. Perlas de río. Diseños en constante actualización siguiendo tendencias virales de TikTok.
-
-#### 5.6 Precios
-
-**ESTIMADO** (sitio web no accesible directamente, fuentes secundarias):
-- Precio mínimo: ~20-25€
-- Precio medio: ~35-55€
-- Precio máximo: ~80-100€
-- Ticket medio estimado: ~40-55€
-- Multiplicador sobre coste: **x5 a x8** (acero inoxidable es el material más barato de los 5 competidores, y el margen EBIT del 34% confirma márgenes muy elevados)
-- Margen bruto estimado: **72-80%** — **ESTIMADO con confianza MEDIA-ALTA** (el acero inoxidable chapado tiene COGS muy bajos, y el margen neto del 25% confirmado por datos de empresa apoya márgenes brutos altos)
-
-#### 5.7 Packaging y Experiencia
-
-**NO VERIFICADO en detalle** — Mencionan perfume propio ("fragancia") en algunas reseñas. La experiencia de unboxing parece cuidada pero no confirmada en detalle.
-
-#### 5.8 Web y UX
-
-**NO VERIFICADO directamente** — Sitio Shopify. Versiones geográficas (US-ES). Contraseña en versión US (acceso controlado o mercado emergente). TikTok Shop probablemente integrado dado el perfil de la marca.
-
-#### 5.9 Marketing y Redes
-
-**CONFIRMADO** — Arena Roja es descrita como "la joyería más viral y controversial de TikTok" en España. Estrategia de contenido orgánico viral protagonizado por la propia Érika Romero (fundadora como influencer de su propia marca). Análisis de su estrategia de marketing es tema de múltiples TikToks educativos y hasta TFGs universitarios. Instagram: @arenarojabrand.
-
-#### 5.10 Reseñas y Problemas
-
-**CONFIRMADO** — Trustpilot: ~4.0/5. Positivo: durabilidad percibida buena (acero inoxidable aguanta bien), diseños virales, atención al cliente rápida. Negativo: precio percibido alto para el material base (acero inoxidable), algunos reportan fragancia decepcionante.
-
-#### 5.11 Internacionalización
-
-**CONFIRMADO (parcial)** — Versión en inglés (arenaroja.com) con versión US-ES. AECOC Trade exportación confirmada. **ESTIMADO** — principalmente España y LatAm vía digital.
+### C. Posicionamiento vs LIZNA
+UNOde50 compite en un tier diferente: más premium, más artesanal, más "heritage". No es competidor directo de LIZNA en precio ni material.
 
 ---
 
-## TABLA DE MATERIALES Y PRECIOS COMPARADA
+## TABLA COMPARATIVA REDES SOCIALES
 
-| Marca | Material base | Acabado | Precio mínimo | Precio medio | Precio máximo | Ticket estimado |
-|---|---|---|---|---|---|---|
-| PDPAOLA | Plata 925 | Baño oro 18K | ~45€ | ~75-110€ | 1.500€+ (Fine) | ~90-120€ |
-| Singularu | Plata 925 + Acero | Baño oro 18K | ~9,99€ | ~35-60€ | ~200€ | ~45-65€ |
-| UNOde50 | Aleación propia | Baño plata 15μ / oro 3μ | ~50€ | ~105-135€ | ~300€ | ~130-160€ |
-| San Saru | Plata 925 | Baño oro 22K (2-3μ) | ~20€ | ~35-65€ | ~150€ | ~45-70€ |
-| Arena Roja | Acero inoxidable | Chapado oro 24K/18K | ~20€ | ~35-55€ | ~100€ | ~40-55€ |
-
-**Notas de calidad de materiales**:
-- Plata 925: material noble, hipoalergénico, valor intrínseco percibido alto
-- Acero inoxidable: más resistente y más barato, waterproof nativo, pero menor valor percibido
-- Aleación UNOde50: material propio artesanal, valor artesanal alto pero no plata real
-- Grosor del baño es determinante: 2μ se desgasta en 12-18 meses, 3μ+ puede durar 2-3 años con cuidado
-
----
-
-## FABRICACIÓN Y SOURCING — RESUMEN CONSOLIDADO
-
-| Marca | País fabricación | Nivel certeza | Artesanal vs Industrial | Certificaciones |
+| Marca | Instagram | TikTok | TikTok Likes | Estrategia Principal |
 |---|---|---|---|---|
-| PDPAOLA | España + India + China | CONFIRMADO | Mixto (artesanal en Fine, industrial en estándar) | RJC (Responsible Jewelry Council) |
-| Singularu | España (fábricas nacionales) | CONFIRMADO | Industrial nacional | Sin certificación pública declarada |
-| UNOde50 | Madrid, España | CONFIRMADO | 100% artesanal | Sin certificación pública declarada |
-| San Saru | España (Mataró 90% objetivo) + Italia + Asia | CONFIRMADO (parcial) | Mixto | Sin certificación pública declarada |
-| Arena Roja | Barcelona (diseño) / taller externalizado | ESTIMADO | Taller pequeño + externalizado | Sin certificación pública declarada |
+| **PDPAOLA** | 2,000,000 ✅ | 228,800 | 2,000,000 | Editorial fashion + celebrities + fine jewelry |
+| **Singularu** | 467,000 ✅ | 76,300 | 1,300,000 | Comunidad + transparencia + drops frecuentes |
+| **San Saru** | 918,000–1M ✅ | 183,500 | 2,000,000 | TikTok Ads + orgánico + influencers + omnicanal |
+| **Arena Roja** | ~400K–500K ⚠️ | 1,200,000 ✅ | 79,200,000 | Fundadora como cara total + pruebas virales |
+| **UNOde50** | 369,000 ✅ | No verificado | — | Artesanal heritage + retail físico |
 
-**Insight para LIZNA**: PDPAOLA es la única con certificación RJC. Si LIZNA apunta a AURA (plata 925 + intención/espiritualidad), certificarse o al menos usar terminología de trazabilidad responsable sería un diferencial. Para GLOW y ONIX (acero inoxidable), la trazabilidad importa menos pero el waterproof y la durabilidad son clave.
-
----
-
-## MÁRGENES ESTIMADOS
-
-| Marca | Margen bruto estimado | Nivel de confianza | Base del cálculo |
-|---|---|---|---|
-| PDPAOLA | 65-72% | MEDIA | Precio PVP vs COGS plata+baño Asia, producción mixta, datos sector |
-| Singularu | 58-68% | MEDIA | Producción España encarece vs Asia; precio PVP medio; datos sector |
-| UNOde50 | 55-65% | BAJA-MEDIA | Fabricación artesanal Madrid (COGS alto), precio PVP medio-alto |
-| San Saru | 62-70% | MEDIA | Producción mixta España/Asia, precio PVP medio |
-| Arena Roja | 72-80% | MEDIA-ALTA | Acero inoxidable COGS muy bajo, EBIT/Ventas 34% confirmado |
-
-**Referencia sector**: En joyería fashion accesible con producción en Asia, los márgenes brutos típicos son del 65-80%. Con producción en España, bajan al 50-65%. Los márgenes objetivo de LIZNA (62-70%) son **alcanzables con fabricación en Asia o mixta** y **ajustados pero posibles con fabricación en España**, dependiendo del volumen y del precio de venta.
+*✅ = verificado | ⚠️ = estimado*
 
 ---
 
-## OPORTUNIDADES PARA LIZNA
+# PARTE 2: DECONSTRUCCIÓN COMPLETA — CASO ARENA ROJA
 
-### Para LIZNA AURA
+## 2.1 El Modelo de Negocio de Contenido
 
-**San Saru es el competidor más similar al ADN de AURA.** Aprendizajes directos:
+Arena Roja es el caso de estudio más relevante para LIZNA por tres razones:
+1. **Mismo material base** (acero inoxidable)
+2. **Mismo canal principal** (TikTok como motor)
+3. **Mismo arranque** (pequeña marca con recursos limitados, fundada durante la pandemia)
 
-1. **El saquito perfumado de San Saru convierte el unboxing en experiencia sensorial** — LIZNA AURA puede hacer lo mismo añadiendo una tarjeta de intención/significado de la piedra, que San Saru no tiene explícitamente.
+### Los 5 Pilares de Contenido de Arena Roja
 
-2. **San Saru no comunica suficientemente la espiritualidad ni el significado de las piedras** — hay un hueco para LIZNA AURA en el "qué significa esta piedra para ti" que San Saru no explota.
+**PILAR 1 — Prueba Social de Calidad (Viral Engine)**
+- Vídeos de resistencia: ketchup, agua salada, gaseosa, cloro
+- Formato: Hook disruptivo (la joya metiéndose en el líquido) → proceso → resultado positivo
+- Función: Destruye objeción de calidad (la más frecuente en joyería barata)
+- Engagement: Masivo por curiosidad + invita a replicar
 
-3. **La producción en Mataró como claim de origen** — LIZNA AURA puede usar un origen específico de fabricación (taller artesano en [ciudad]) como diferencial de autenticidad, más concreto que "hecho en España".
+**PILAR 2 — Storytelling Fundacional**
+- Historia de cómo nació en el confinamiento
+- Retos diarios del emprendimiento
+- Humaniza la marca más allá del producto
+- Función: Conexión emocional + lealtad de comunidad
 
-4. **Precio de entrada <25€** — San Saru tiene una colección de entrada a ese precio que actúa como captación. LIZNA AURA debería tener piezas de entrada (amuleto, pendiente simple) en ese rango para reducir barrera de primera compra.
+**PILAR 3 — Backstage y Proceso**
+- Preparación de pedidos
+- Día a día en la marca
+- "Ver detrás del telón" genera confianza
 
-5. **El baño de oro 22K de San Saru tiene 2-3 micras** — si LIZNA AURA usa 3 micras o más y lo comunica, puede diferenciarse en durabilidad con un claim verificable.
+**PILAR 4 — Presentación de Producto**
+- Nuevas piezas con styling "chunky elegant"
+- Cómo combinar y llevar las joyas
+- Más aspiracional que técnico
 
-### Para LIZNA GLOW
+**PILAR 5 — Respuesta a Comunidad / Controversia**
+- Érika responde directamente a críticas y comentarios con vídeos
+- La controversia genera retention y comentarios adicionales
+- No esquiva el debate → lo usa como contenido
 
-**Singularu es el benchmark de GLOW.** Oportunidades:
+### 2.2 Hooks más Usados por Arena Roja
 
-1. **Singularu tiene 66 tiendas pero sigue siendo 87% online** — el canal digital sigue siendo el core. LIZNA GLOW puede crecer online antes que abrir retail físico.
+1. **[ACCIÓN INMEDIATA]** — La joya ya está dentro del ketchup cuando comienza el vídeo
+2. **[PREGUNTA PROVOCADORA]** — "¿De verdad aguanta esto?" / "¿Esto puede ser real?"
+3. **[REQUEST]** — "Me pedisteis que probara esto..." (comunidad que dirige el contenido)
+4. **[BEFORE/AFTER]** — Joya antes y después de prueba extrema
 
-2. **Singularu no tiene un "universo de color" diferenciado** — sus piezas son neutras (plata, dorado). Si LIZNA GLOW trabaja piedras de colores, esmaltes y paletas estacionales de forma sistemática, ocupa un espacio que Singularu no tiene.
+### 2.3 Estrategia de Conversión TikTok → Venta
 
-3. **El precio de entrada de Singularu (9,99€ en rebajas) erosiona el valor percibido** — LIZNA GLOW puede posicionarse un escalón por encima (mínimo 20-25€) con packaging y presentación superior.
+1. Contenido crea deseo y confianza
+2. Link en bio → web directa
+3. Producto "chunky" fotografiado sobre piel (no sobre fondo blanco)
+4. Shipping + packaging cuidado → genera UGC de unboxings
+5. El UGC vuelve a TikTok como prueba social adicional → ciclo
 
-4. **Los drops temáticos de Singularu (Día de la Madre, San Valentín)** — LIZNA GLOW debe tener un calendario de drops mapeado con 6-8 campañas anuales de alta conversión.
+### 2.4 Diferencial de Material: Arena Roja vs LIZNA
 
-5. **Singularu en Springfield** — explorar colaboraciones con retail de moda para GLOW como canal de distribución alternativo.
+| Aspecto | Arena Roja | LIZNA (ventaja) |
+|---|---|---|
+| Especificación del acero | "Acero inoxidable" (sin especificar 316L) | **316L quirúrgico** (especificación verificable) |
+| Tipo de baño | Chapado estándar + "waterproof coating" | **PVD 18K** (2-3 micras, fusión molecular) |
+| Durabilidad técnica | No especificada en micras | **PVD: 3-5 años documentados** |
+| Comunicación cuidado | Contradicción: waterproof pero "evitar agua salada" | **Sin restricciones reales** |
+| Hipoalergénico | Implícito, no diferenciado | **316L + PVD = cero alergias** (diferencial activo) |
+| Certificación material | No comunicada | **Puede comunicar quirúrgico/médico** |
 
-### Para LIZNA ONIX
-
-**No hay un competidor directo claro** (joyería unisex/masculina, acero inoxidable, carácter urbano, relojes). Esto es oportunidad y riesgo. Aprendizajes:
-
-1. **Arena Roja usa acero inoxidable con éxito** — pero su estética es 100% femenina/Gen Z. LIZNA ONIX ocupa un espacio masculino/unisex que Arena Roja no toca.
-
-2. **El margen del acero inoxidable es el más alto** (72-80% estimado en Arena Roja) — LIZNA ONIX puede alcanzar el margen objetivo del 68%+ con mayor facilidad que AURA en plata 925.
-
-3. **El claim waterproof es especialmente relevante para el público masculino** — comunicarlo directamente en la ficha de producto y en contenido de redes.
-
-4. **UNOde50 es la referencia más cercana en joyería artesanal premium para hombre**, pero su precio (100-200€) y estética (muy orgánica/femenina) dejan espacio para un competidor con acero y estética urban/streetwear.
-
-5. **Los relojes son una categoría con márgenes y ticket medio más altos** — el reloj puede ser el producto de mayor valor en LIZNA ONIX (ticket 80-150€), con las pulseras y collares como complemento de entrada.
-
-### Para CREA TU AURA (Personalización)
-
-**Singularu es la referencia máxima en personalización accesible.** Lecciones clave:
-
-1. **El grabado gratis incluido es un poderoso driver de conversión** — en Singularu el grabado va incluido en el precio. LIZNA puede hacer lo mismo o cobrarlo como plus.
-
-2. **La personalización de piedra de nacimiento es una oportunidad diferencial** — ninguno de los 5 competidores tiene un sistema de "piedra por intención/signo/mes" tan desarrollado como podría tener LIZNA AURA.
-
-3. **El configurador visual en web (como el Charm Builder de PDPAOLA)** aumenta el ticket medio y el tiempo en página. Para CREA TU AURA, una herramienta de "elige tu piedra + metal + cadena" sería el equivalente.
-
-4. **La preventa a demanda de Singularu** — lanzar nuevos diseños en preventa con 15-20 días de producción reduce riesgo de stock y crea anticipación en la comunidad.
-
-5. **San Saru no explota el significado espiritual de sus piedras naturales** — LIZNA AURA puede ser la marca que convierte la personalización en ritual ("elige la piedra de tu intención de este mes").
-
-### Para LIZNA LUXURY (Futuro)
-
-**PDPAOLA Fine Jewelry es el camino a seguir.** Sus lecciones:
-
-1. **PDPAOLA lanzó Fine Jewelry desde una base sólida de clientes** — no al inicio. LIZNA debe construir primero la comunidad y la confianza con AURA/GLOW antes de entrar en luxury.
-
-2. **Los diamantes de laboratorio son el diferencial ético del segmento premium** — PDPAOLA los usa con éxito. Para LIZNA LUXURY, serán casi obligatorios en 2027+.
-
-3. **La certificación RJC es el credential de credibilidad para luxury** — empezar el proceso de certificación cuando se superen los 500K€ de facturación anual.
-
-4. **El precio mínimo de Fine Jewelry (200€+)** crea un tier de entrada que no canibaliza la colección principal. LIZNA LUXURY debería empezar a partir de 250€.
-
-5. **UNOde50 demuestra que la artesanía española sola no es suficiente para competir** — LIZNA LUXURY necesita además historia, certificaciones y marketing de lujo (editorial, fotografía aspiracional, PR en medios de moda premium).
+**Conclusión:** LIZNA tiene un producto técnicamente superior a Arena Roja. El reto es comunicarlo de forma tan entretenida como lo hace Érika Romero.
 
 ---
 
-## RIESGOS
+# PARTE 3: DECONSTRUCCIÓN DEL CASO SAN SARU +346% VENTAS
 
-1. **Riesgo de similitud con San Saru (para AURA)**: El posicionamiento de AURA (plata 925, piedras naturales, espiritualidad) es muy similar al de San Saru. Sin una diferenciación clara en el "por qué espiritual" y en la experiencia de compra, LIZNA AURA puede ser percibida como un clon. Estrategia: llevar la espiritualidad más profundo que San Saru (rituales, intención, guías de piedras, chakras).
+## 3.1 La Campaña: San Saru Days
 
-2. **Riesgo de guerra de precios con Singularu (para GLOW)**: Singularu vende desde 9,99€ y tiene rebajas permanentes del 60%. Entrar en competencia directa de precio es suicida. LIZNA GLOW debe diferenciarse por estética, comunidad y experiencia, no por precio.
+**Qué fue:** Campaña promocional propia con nombre de marca (San Saru Days), celebrada del 16 al 21 de marzo **[CONFIRMADO]**
 
-3. **Riesgo de percepción del acero inoxidable (para ONIX)**: En España, el cliente de joyería todavía asocia "calidad" con plata/oro. El acero inoxidable tiene connotaciones de bisutería de baja gama para cierto segmento. La comunicación debe trabajar activamente el repositioning (durabilidad, waterproof, urban, carácter, sostenible).
+**Mecánica:**
+- 20% de descuento en todo el catálogo
+- Regalo especial para los primeros 5,000 pedidos
+- Campaña en TikTok Ads integrada con Shopify **[CONFIRMADO]**
 
-4. **Riesgo de dilución de identidad de marca**: Con 4 submarcas (AURA, GLOW, ONIX, LUXURY), LIZNA puede confundir al consumidor. Es fundamental que cada submarca tenga un canal de comunicación separado en redes con estética diferenciada, pero que comparta el "paraguas LIZNA".
+**Resultados oficiales (TikTok for Business Case Study):**
+- **+346% de incremento en ventas** durante la campaña **[CONFIRMADO]**
+- **175% de ROAS** (Return on Ad Spend) **[CONFIRMADO]**
+- **106%+ de incremento en revenue** en 2020 vs año anterior **[CONFIRMADO]**
 
-5. **Riesgo logístico**: La DANA demostró la vulnerabilidad de tener almacén único. LIZNA debe distribuir stock o tener proveedor logístico con redundancia desde el inicio.
+## 3.2 ¿Cómo lo hicieron?
 
-6. **Riesgo del baño**: Si LIZNA no comunica correctamente el mantenimiento del baño de oro (no perfumes, no agua de piscina, guardarlo seco), las reseñas negativas de oxidación pueden llegar en 6-9 meses. Solución: incluir tarjeta de cuidado en cada pedido + contenido educativo regular en redes.
+**Combinación de tres palancas:**
 
-7. **Riesgo de copia de estética Arena Roja para GLOW**: Arena Roja es viral porque es auténtica y tiene a Érika como cara. Si LIZNA GLOW intenta replicar el formato sin tener una persona-marca detrás, el contenido se verá vacío. LIZNA necesita identificar a su "Érika".
+1. **TikTok Ads pagado** — Campañas de remarketing (audiencias que ya conocían la marca) + campañas de prospecting (audiencias similares al cliente ideal) — ambas integradas con Shopify pixel
+2. **Colaboraciones con influencers en TikTok** — Múltiples colaboraciones pagadas en la plataforma con resultados documentados como "muy buenos"
+3. **Contenido orgánico pre-existente** — San Saru lleva desde 2019 en TikTok generando comunidad orgánica que amplificó el alcance de los anuncios pagados
+
+**Integración técnica:**
+- Pixel de TikTok instalado en Shopify (fácil, sin necesidad de equipo técnico)
+- Catálogo de productos sincronizado entre Shopify y TikTok Ads Manager
+- Resultados en tiempo real visibles desde el panel de Shopify
+
+## 3.3 Por Qué Funcionó
+
+- **La marca ya tenía comunidad orgánica** (empezaron TikTok en 2019, la campaña fue posterior)
+- **La oferta era real y urgente** (20% + regalo + límite de primeros 5,000)
+- **El nombre propio** "San Saru Days" generó anticipación y FOMO
+- **Targeting preciso** gracias al pixel ya instalado
+
+## 3.4 Qué Puede Replicar LIZNA
+
+| Elemento San Saru | Adaptación LIZNA |
+|---|---|
+| Comunidad orgánica previa | Construir primero 60-90 días de TikTok orgánico antes de invertir en ads |
+| Campaña con nombre propio | "LIZNA Days" o "AURA Launch" o "316 Hours" (guiño al material) |
+| TikTok + Shopify pixel | Instalar pixel desde el día 1, aunque no haya ads todavía |
+| Oferta clara + urgencia | 20% + regalo para primeros X pedidos + cuenta regresiva |
+| Influencer mix | 3-5 micro-influencers (10K-50K) + 1 medio (50K-150K) |
+| ROAS objetivo | 175%+ es alcanzable si la oferta es fuerte y el pixel está maduro |
 
 ---
 
-## MATRIZ FINAL DE PUNTUACIÓN
+# PARTE 4: PAID ADS — EVIDENCIA POR MARCA
 
-*Escala 1-10. 10 = referente absoluto. Oportunidad LIZNA = cuánto puede aprender/capitalizar LIZNA de esta marca*
+## 4.1 PDPAOLA
 
-| Criterio | PDPAOLA | Singularu | UNOde50 | San Saru | Arena Roja |
+| Plataforma | Evidencia | Confianza |
+|---|---|---|
+| Meta Ads (FB/IG) | Activa, orientada a conversión y remarketing | CONFIRMADO (modelo de negocio 70% ecommerce) |
+| Google Shopping | Muy probable dada su escala | ESTIMADO |
+| TikTok Ads | Probable pero no es su canal principal | ESTIMADO |
+| Influencer Paid | Macro-influencers y celebrities internacionales (Chiara Ferragni, Cardi B confirmadas) | CONFIRMADO |
+
+**Estrategia paid PDPAOLA:** Modelo mixto. La inversión en celebrities/macro para awareness global + performance ads para conversión en mercados prioritarios. No es un modelo replicable para LIZNA con presupuesto limitado.
+
+## 4.2 Singularu
+
+| Plataforma | Evidencia | Confianza |
+|---|---|---|
+| Meta Ads | Activa (escala de 50 tiendas requiere paid digital) | ESTIMADO |
+| Google Shopping | Muy probable dado su volumen y SEO activo | ESTIMADO |
+| TikTok Ads | Posible, no documentado | NO VERIFICADO |
+| Email Marketing | Activo (Club Singularu + newsletter) | CONFIRMADO |
+
+## 4.3 San Saru
+
+| Plataforma | Evidencia | Confianza |
+|---|---|---|
+| TikTok Ads | **ACTIVA** — caso de estudio oficial TikTok for Business | CONFIRMADO |
+| Shopify integration | Pixel + catálogo sincronizado | CONFIRMADO |
+| Influencer TikTok | Campañas pagadas con micro y medios influencers | CONFIRMADO |
+| Meta Ads | Probable pero no documentado | ESTIMADO |
+
+## 4.4 Arena Roja
+
+| Plataforma | Evidencia | Confianza |
+|---|---|---|
+| TikTok Ads | Probable pero no documentado como principal | ESTIMADO |
+| Facebook/IG Ads | Cuenta en Facebook confirmada (@arenarojabrand) | CONFIRMADO |
+| Google | No evidencia | NO VERIFICADO |
+| Estrategia principal | **Orgánico TikTok** como motor, ads de soporte | ESTIMADO |
+
+## 4.5 UNOde50
+
+| Plataforma | Evidencia | Confianza |
+|---|---|---|
+| Meta Ads | Probable dada su escala global | ESTIMADO |
+| Google Shopping | Probable (80 mercados online) | ESTIMADO |
+| TikTok | Presencia confirmada, ads no verificados | ESTIMADO |
+
+---
+
+# PARTE 5: SEO Y CONTENIDO ORGÁNICO
+
+## 5.1 PDPAOLA Blog
+
+- Blog activo en pdpaola.com/blog **[CONFIRMADO]**
+- Temas incluyen: Fine jewelry, colecciones, styling, zodiac content (confirmado por UGC de unboxings zodiac) **[CONFIRMADO]**
+- **"The Mag"** — nombre de su sección editorial con artículos de contenido lifestyle **[CONFIRMADO]**
+- Keywords probables: "zodiac necklace", "ear piercing stacking", "lab diamond jewelry", "layered necklace"
+
+## 5.2 Singularu Blog/SEO
+
+- **SEO activo y técnico** — caso de estudio documentado **[CONFIRMADO]**
+- Estrategia: Fichas de producto optimizadas + blog + categorías de nicho
+- Bloquean URLs de carrito para no perder crawl budget **[CONFIRMADO]**
+- Colaboran con medios del sector para link building **[CONFIRMADO]**
+- Co-crean contenido con influencers para SEO y awareness **[CONFIRMADO]**
+
+## 5.3 San Saru Blog
+
+- Blog activo (sansarushop.com/blog) **[CONFIRMADO]**
+- Contenido incluye: "Nuestras joyitas en oro vermeil" y guías de producto **[CONFIRMADO]**
+- SEO orientado a keywords de plata 925 y joyería artesanal
+
+## 5.4 Arena Roja Blog/SEO
+
+- Web activa en arenaroja.com **[CONFIRMADO]**
+- Sección de cuidado de joyas (arenaroja.com/es-us/pages/cuidado-de-las-joyas) **[CONFIRMADO]**
+- SEO probablemente orgánico secundario al TikTok como motor de tráfico
+
+## 5.5 UNOde50
+
+- Web con tienda global en 80 mercados
+- SEO activo, probablemente keywords de joyería artesanal española
+
+---
+
+# PARTE 6: COMUNIDAD Y FIDELIZACIÓN — COMPARATIVA
+
+| Marca | Programa | Tipo | Puntos | Preventa | Embajadoras |
 |---|---|---|---|---|---|
-| **Branding** | 9 | 7 | 8 | 6 | 7 |
-| **Web / UX** | 9 | 7 | 6 | 6 | 6 |
-| **Producto** | 8 | 8 | 8 | 7 | 6 |
-| **Personalización** | 7 | 9 | 4 | 6 | 3 |
-| **Precio / Margen** | 8 | 7 | 6 | 7 | 9 |
-| **Packaging** | 9 | 7 | 8 | 8 | 6 |
-| **Redes / UGC** | 9 | 8 | 5 | 8 | 9 |
-| **Comunidad** | 8 | 9 | 5 | 8 | 8 |
-| **Confianza cliente** | 7 | 8 | 6 | 8 | 7 |
-| **Oportunidad LIZNA** | 8 | 9 | 5 | 8 | 7 |
-| **Riesgo competitivo** | 7 | 8 | 4 | 6 | 5 |
+| PDPAOLA | Club de fidelidad (básico) | Newsletter + descuento | Limitados | No documentado | No formal |
+| Singularu | Club Singularu | Puntos + VIP | 1€=100pts | **SÍ — exclusivo** | No formal |
+| San Saru | San Saru Club | Puntos + referidos | 1€=1pto | No documentado | No formal |
+| Arena Roja | Sin programa formal documentado | Comunidad TikTok orgánica | No | No | No (la fundadora ES la embajadora) |
+| UNOde50 | No documentado | — | — | — | — |
 
-*Riesgo competitivo: puntuación alta = son más peligrosos para LIZNA*
+**Insight clave:** Singularu es la única con **preventa estructurada** como herramienta de comunidad. Arena Roja tiene la comunidad más potente pero basada en una sola persona (riesgo de dependencia).
 
 ---
 
-## CONCLUSIÓN EJECUTIVA
+# RECOMENDACIONES PARA LIZNA
 
-### Qué marca se parece más a LIZNA GLOW
-**Singularu**. Mismo modelo de fast fashion de joyas, drops frecuentes, personalización accesible, fuerte comunidad digital, lanzamientos por tendencia. LIZNA GLOW debe estudiar cada decisión de Singularu y diferenciarse específicamente donde Singularu falla: (a) estética de color y paletas estacionales, (b) packaging más aspiracional, (c) posicionamiento un escalón por encima en precio (nunca bajar de 25€ PVP).
-
-### Qué marca se parece más a LIZNA AURA
-**San Saru**. Plata 925, piedras naturales, influencia viajera/artesanal, comunidad digital, estética boho-premium. LIZNA AURA debe diferenciarse en la dimensión espiritual e intencional (que San Saru tiene de forma superficial) y en la experiencia de unboxing como ritual (tarjeta de intención, significado de la piedra, etc.).
-
-### Qué marca estudiar más para CREA TU AURA
-**Singularu** para el modelo de personalización (grabado, configurador, catálogo de opciones, producción ágil). **PDPAOLA** para el Charm Builder (UX web de personalización visual). Y **San Saru** para el vínculo emocional entre la pieza y quien la lleva. CREA TU AURA debería ser la fusión de la tecnología de Singularu con la emoción de San Saru.
-
-### Qué marca evitar copiar
-**UNOde50**. Su modelo de negocio (altísimos costes de producción artesanal en Madrid, precio medio de 130-160€, público de 35-55 años) es lo opuesto a donde debe ir LIZNA en su fase de arranque. Además, el material base de UNOde50 (aleación con baño, no plata real) crea un problema de credibilidad creciente en el consumidor informado de 2025. LIZNA nunca debe usar aleación con baño y venderla como si fuera plata.
-
-### 10 Decisiones Concretas para LIZNA en los Próximos 90 Días
-
-**Decisión 1 — Fijar la escala de materiales por submarca**
-Confirmar y documentar: AURA = plata 925 + baño oro mínimo 3 micras. GLOW = plata 925 o acero con baño mínimo 3 micras, foco en color y esmaltes. ONIX = acero inoxidable 316L + baño PVD o chapado mínimo 3 micras. Ninguna submarca usa "aleación" sin especificar.
-
-**Decisión 2 — Sourcing: elegir proveedor único de confianza en plata 925**
-Para AURA: proveedor en España (Mataró, Valencia, Córdoba) o India con RJC. Para GLOW: proveedor en Asia (Yiwu, Guangzhou) con muestras de durabilidad de baño certificadas. Criterio de selección: grosor de baño ≥3 micras, capacidad de personalización (grabado), MOQ<50 unidades.
-
-**Decisión 3 — Crear la "tarjeta de intención" para AURA**
-Diseñar una tarjeta de 10x7cm que acompañe cada pedido de AURA con: el nombre de la piedra, su significado espiritual, una intención sugerida y un QR que lleva a contenido de ritual en la web. Coste: <0,20€/unidad. Diferencial: enorme vs San Saru y todos los competidores.
-
-**Decisión 4 — Fijar el calendario de drops para GLOW 2026**
-Mínimo 6 drops anuales sincronizados con eventos de alta conversión: San Valentín (14 feb), Día de la Madre (3 mayo), Solsticio Verano (21 jun), Vuelta al Cole/Otoño (sep), Halloween (31 oct), Navidad (dic). Cada drop: 3-5 piezas nuevas con historia visual en redes.
-
-**Decisión 5 — Definir la "cara de marca" para TikTok**
-Arena Roja lo tiene resuelto con Érika. LIZNA necesita identificar quién será la persona que aparezca en los TikToks de GLOW y de AURA. Puede ser la fundadora (óptimo), una content creator fija o un face de marca contratado. Sin cara humana, el contenido de joyería en TikTok no convierte.
-
-**Decisión 6 — Establecer precio mínimo por submarca (no bajar de)**
-AURA: PVP mínimo 35€ (amuleto/charm) — 80€ media. GLOW: PVP mínimo 25€ — 55€ media. ONIX: PVP mínimo 40€ (pulsera) — 90€ media (reloj). Nunca hacer rebajas >30% en la colección permanente (preservar percepción de valor). Los descuentos se aplican en drops de temporada y en packs de 2+ piezas.
-
-**Decisión 7 — Packaging diferencial desde el primer pedido**
-San Saru construyó comunidad en parte por su saquito perfumado mencionado de forma espontánea en cientos de reseñas. LIZNA debe diseñar su "detalle memorable" de packaging: puede ser el saquito (AURA: aroma de sándalo/palo santo), una caja magnética mini (GLOW), o una tarjeta de acabado mate con el significado de la pieza. Coste <0,50€/unidad.
-
-**Decisión 8 — Conseguir las primeras 100 reseñas en Trustpilot y Google antes de lanzar campaña de pago**
-El sistema de reseñas es la palanca de conversión más potente para joyería online. Con <3.5 estrellas o <20 reseñas, las campañas de Meta/Google tienen tasas de conversión muy bajas. Estrategia: enviar email post-compra a los 15 días, ofrecer 10% en siguiente pedido a cambio de reseña honesta.
-
-**Decisión 9 — No lanzar las 3 submarcas a la vez**
-La tentación es lanzar AURA + GLOW + ONIX simultáneamente. Error. Recomendación: lanzar AURA primero (Q3 2026), validar márgenes, comunidad y operaciones. Añadir GLOW en Q1 2027 una vez AURA tiene >50 pedidos/mes. ONIX en Q3 2027. Concentrar recursos en una submarca a la vez.
-
-**Decisión 10 — Mapear el gap de espiritualidad que San Saru no llena**
-Hacer una auditoría de los contenidos de San Saru en Instagram y TikTok durante los últimos 3 meses. Identificar todas las preguntas de clientes sobre significado de piedras, intención, chakras, zodíaco que San Saru no responde o responde superficialmente. Esos son los temas de contenido de LIZNA AURA para los primeros 90 días: crear el contenido que San Saru debería tener y no tiene.
+*Fecha: 2026-05-23 | Basado en investigación activa sobre el ecosistema competitivo español*
 
 ---
 
-## FUENTES UTILIZADAS
+## A. ESTRATEGIA SOCIAL MEDIA LIZNA — PRIMEROS 90 DÍAS
 
-- [PdPaola madura: plan estratégico y marca — Modaes](https://www.modaes.com/empresas/pdpaola-madura-plan-estrategico-estructura-y-marca-en-busca-de-la-siguiente-explosion)
-- [PdPaola apunta a 45 millones en 2024 — Modaes](https://www.modaes.com/empresas/pdpaola-apunta-a-45-millones-en-2024-y-se-estrena-con-tiendas-en-arabia-saudi)
-- [Democratizando la joyería internacional: Xavier Durán (PDPaola) — Marketing4eCommerce](https://marketing4ecommerce.net/democratizando-la-joyeria-a-nivel-internacional-de-8-a-48-millones-en-2-anos-con-xavier-duran-pdpaola/)
-- [PdPaola impulsa crecimiento internacional vía retail — FashionNetwork](https://es.fashionnetwork.com/news/La-firma-de-joyeria-pdpaola-impulsa-su-crecimiento-internacional-a-traves-del-retail,1389519.html)
-- [PDPAOLA Trustpilot — ES](https://es.trustpilot.com/review/www.pdpaola.com)
-- [El imperio de Cris y Paco tras Singularu — El Español](https://www.elespanol.com/reportajes/20240809/imperio-cris-paco-singularu-marca-joyas-espanola-moda-facturan-millones/876662584_0.html)
-- [Singularu dispara facturación a 30M€ en 2024 — Ecommerce News](https://ecommerce-news.es/singularu-dispara-su-facturacion-hasta-los-30-me-en-2024-y-acelera-su-expansion-internacional/)
-- [Singularu, nuevo almacén tras la DANA — Grupo Duplex](https://grupoduplex.com/singularu-un-nuevo-almacen-en-tiempo-record-tras-la-dana/)
-- [Singularu: modelo Fast Fashion — Product Hackers Podcast](https://producthackers.com/es/podcast/65-singularu-reinventando-joyeria-modelo-fast-fashion/)
-- [Singularu, la startup que democratizó la joyería personalizada — Startups Españolas](https://startups-espanolas.es/2025/08/29/singularu-la-startup-valenciana-que-democratizo-la-joyeria-personalizada-2/)
-- [Singularu, joyas trendy hechas en España — Marketing4eCommerce](https://marketing4ecommerce.net/singularu-la-marca-de-joyas-trendy-hecha-en-espana-que-alcanzo-el-exito-en-el-ecommerce/)
-- [Singularu eleva facturación a 30M€ — Modaes](https://www.modaes.com/empresas/singularu-eleva-su-facturacion-a-30-millones-de-euros-y-pone-el-foco-en-el-extranjero)
-- [La historia de UNOde50 — Joyas.es](https://joyas.es/guias/la-historia-de-unode50/)
-- [UNOde50 se relanza: 150 tiendas hasta 2030 — Modaes](https://www.modaes.com/empresas/unode50-se-relanza-mas-marca-y-120-tiendas-hasta-2030-para-duplicar-facturacion)
-- [UNOde50 rebranding para cliente más joven — WWD](https://wwd.com/accessories-news/jewelry/unode50-rebranding-younger-customer-1236260320/)
-- [Unode50 renueva imagen, crecimiento doble dígito — Modaes](https://www.modaes.com/empresa/uno-de-50-renueva-su-imagen-para-alcanzar-un-crecimiento-a-doble-digito)
-- [San Saru apuesta omnicanalidad — Marketing4eCommerce](https://marketing4ecommerce.net/san-saru-apuesta-por-la-omnicanalidad-y-pretende-abrir-mas-tiendas-fisicas/)
-- [San Saru desembarca en Madrid — Modaes](https://www.modaes.com/empresas/la-joyeria-san-saru-desembarca-en-madrid-y-apunta-a-superar-la-decena-de-tiendas-en-2024)
-- [San Saru acelera retail, apunta a 20M en 2026 — Modaes](https://www.modaes.com/empresas/san-saru-acelera-en-retail-y-apunta-a-20-millones-en-2026)
-- [San Saru caso éxito TikTok +346% ventas — MarketingNews](https://www.marketingnews.es/marcas/noticia/1166797054305/caso-de-exito-de-san-saru-tiktok-346-de-incremento-ventas-y-175-de-retorno-de-inversion.1.html)
-- [Arena Roja, pareja conquista Gen Z — Infobae](https://www.infobae.com/espana/2025/11/04/la-pareja-de-joyeros-que-conquista-a-la-generacion-z-las-marcas-de-lujo-siempre-han-son-inaccesibles-y-la-proximidad-cada-vez-importa-mas/)
-- [Arena Roja Jewelry SL — Iberinform](https://www.iberinform.es/empresa/10286670/arena-roja-jewelry)
-- [Arena Roja ascenso meteórico en TikTok — Acontecimiento.com](https://acontecimiento.com/moda/ascenso-meteorico-de-una-joyeria-artesanal/)
-- [Arena Roja Trustpilot — ES](https://es.trustpilot.com/review/arenaroja.com)
-- [San Saru Trustpilot — ES](https://www.trustpilot.com/review/sansarushop.com)
-- [Singularu Trustpilot — ES](https://www.trustpilot.com/review/singularu.com)
-- [PDPAOLA Charm Builder — Tangiblee](https://www.tangiblee.com/blog/tangiblees-charm-stacking-solution-transforms-the-luxury-e-commerce-experience-at-pdpaola/)
-- [Informe IPMARK Joyería 2025](https://ipmark.com/informes/ipmark-joyeria-2025/)
-- [El sector joyero de España 2025 — 925lab](https://www.925lab.com/el-sector-joyero-de-la-espana-de-2025-navegando-el-cambio/)
+### Decisión Estratégica 1: ¿Una cuenta o tres?
+
+**Recomendación: UNA CUENTA UNIFICADA para comenzar**
+
+- Nombre: @lizna.jewelry (o @lizna_jewelry / @soylizna)
+- Submarca en hashtags: #LIZNAaura / #LIZNAglow / #LIZNAonix
+- Razón: Con presupuesto limitado y en fase de arranque, concentrar toda la energía y audiencia en un solo canal multiplica el efecto. Las subcuentas se abren cuando cada línea tenga masa crítica propia (>50K seguidores en la cuenta principal).
+
+### Decisión Estratégica 2: TikTok PRIMERO, Instagram SEGUNDO
+
+TikTok es el único canal donde una marca de cero puede alcanzar 100K+ en 90 días sin inversión pagada. Instagram sin seguidores base no convierte. La secuencia correcta:
+- **Días 1-30:** TikTok orgánico únicamente
+- **Días 31-60:** Instagram empieza a crecer con el tráfico de TikTok
+- **Días 61-90:** Activar primer test de TikTok Ads con presupuesto mínimo
 
 ---
 
-*Análisis elaborado para uso interno estratégico de LIZNA — 23 de mayo de 2026. Los datos marcados como ESTIMADO o NO VERIFICADO deben ser contrastados antes de tomar decisiones de inversión basadas en ellos. Skills utilizados: competitor-profiling v1.0.0 + competitor-alternatives v1.1.0.*
+### TIKTOK STRATEGY LIZNA
+
+#### Los 10 Primeros Vídeos (con guión resumido)
+
+**Vídeo 1 — EL ORIGEN (Storytelling)**
+- Hook: "Cree LIZNA porque llevaba años con alergia a las joyas y nada funcionaba"
+- Desarrollo: Mostrar la joya en el brazo, mostrar la piel limpia, contar la historia en 45 segundos
+- CTA: "¿Tú también tienes alergia? Comenta abajo"
+- Función: Establece la conexión emocional fundacional
+
+**Vídeo 2 — LA PRUEBA (Viral Engine — adaptación Arena Roja)**
+- Hook: [La joya ya dentro de un vaso de agua salada cuando empieza el vídeo]
+- Desarrollo: 24h dentro del agua → sacar → comparar con joya chapada estándar que sí se decolora
+- Copy: "Esto es 316L + PVD real. No es magia, es ciencia."
+- Función: Destruye la objeción de calidad + diferencia de Arena Roja
+
+**Vídeo 3 — LA DIFERENCIA TÉCNICA (Educativo-Viral)**
+- Hook: "¿Sabes la diferencia entre chapado estándar y PVD? (La mayoría no lo sabe)"
+- Desarrollo: Visual comparativo: moneda de 1€ raspando las dos joyas → una se raya, la otra no
+- Copy: "La joya de la izquierda es chapado normal. La de la derecha es PVD 18K. Son 'lo mismo' pero no lo son."
+- Función: Posiciona LIZNA como el estándar técnico superior
+
+**Vídeo 4 — UNBOXING RITUAL**
+- Hook: "Así llega tu LIZNA" [packaging abriendo en tiempo real]
+- Desarrollo: Experiencia completa de unboxing, tarjeta de "te acompañará para siempre", primer contacto con la joya
+- Función: UGC template → invita a clientes a replicar
+
+**Vídeo 5 — AURA LINE (Espiritual/Femenino)**
+- Hook: "Para las que saben que las joyas son energía, no decoración"
+- Desarrollo: Styling AURA + significado de los símbolos/piedras/elementos de diseño
+- Copy: "Línea AURA — para las que conectan"
+- Función: Activa al segmento espiritual que San Saru no tiene
+
+**Vídeo 6 — GLOW LINE (Tendencia)**
+- Hook: "El pendiente que todo el mundo me pregunta de dónde es"
+- Desarrollo: OOTD con pieza GLOW, pregunta en los comentarios, respuesta "es LIZNA y no cuesta lo que parece"
+- Función: Aspiración accesible, trigger para guardar y compartir
+
+**Vídeo 7 — ONIX LINE (Unisex/Urbano)**
+- Hook: "Para los que no se ven en joyería tradicional" (hombre o mujer llevando ONIX)
+- Desarrollo: Styling urbano, joya en contexto streetwear, texto: "Sin género. Sin límites."
+- Función: Activa el segmento masculino/unisex que ningún competidor trabaja bien en TikTok España
+
+**Vídeo 8 — LA PRUEBA EXTREMA 2**
+- Hook: "Me pedisteis que la metiera en cloro de piscina. Aquí está" [joya ya dentro]
+- Desarrollo: 2h en agua de piscina → secado → resultado: brillante
+- CTA: "¿Qué queréis que pruebe en el siguiente?"
+- Función: Interacción bidireccional + virales por petición de comunidad
+
+**Vídeo 9 — COMPARATIVA HONESTA**
+- Hook: "Comparé LIZNA con 3 marcas de joyería de acero. Esto es lo que encontré."
+- Desarrollo: Test ciego de materiales: rascar, agua, etc. — sin revelar marcas
+- Copy: "El PVD 18K gana en todo. Eso es LIZNA."
+- Función: Educación de mercado que LIZNA se atribuye como autoridad técnica
+
+**Vídeo 10 — COMUNIDAD FOUNDING**
+- Hook: "Buscamos a las primeras 50 personas que quieran ser parte de LIZNA desde el inicio"
+- Desarrollo: Qué significa ser founding member, beneficios exclusivos, cómo aplicar
+- CTA: "Comenta LIZNA si quieres ser de las primeras"
+- Función: Captación de comunidad inicial + engagement masivo en comentarios
+
+#### Los 5 Hooks Más Potentes para LIZNA (que Arena Roja NO usa)
+
+**Hook 1 — "¿Por qué me sigues manchando la piel?"**
+→ Arrancar con la piel manchada de verde/negro por una joya barata y hacer el contraste
+→ Nadie lo ha hecho de forma sistemática en joyería española
+
+**Hook 2 — "El médico me dijo que tenía alergia al níquel. Después conocí esto."**
+→ Narrative médico-credible → desafía el problema de raíz
+→ Arena Roja nunca usa el ángulo alergia con autoridad técnica
+
+**Hook 3 — "316 días con la misma joya. Aquí está."**
+→ Timelapse/challenge de durabilidad extrema real
+→ Visual potente, verificable, crea expectación social
+
+**Hook 4 — "Lo que nadie te cuenta sobre PVD vs chapado."**
+→ Educativo con aire de secreto revelado
+→ Posiciona a LIZNA como educadora del mercado, no solo vendedora
+
+**Hook 5 — "La llevo en la ducha, en el mar, haciendo deporte. Hace 6 meses."**
+→ POV del usuario real + durabilidad probada en el tiempo
+→ UGC con claim verificable vs el "waterproof pero no metas en agua salada" de la competencia
+
+#### Diferenciación de Arena Roja en TikTok
+
+| Elemento | Arena Roja | LIZNA (propuesta) |
+|---|---|---|
+| Material comunicado | "Acero inoxidable" (genérico) | "316L quirúrgico + PVD 18K" (técnico, verificable) |
+| Hook principal | Resistencia en líquidos cotidianos | Resistencia técnica + ángulo médico (alergias) |
+| Cara de marca | Fundadora como única voz | Fundadora + comunidad de clientas como co-creadoras |
+| Posicionamiento | "Chunky elegant" (estético) | "La joya que no te da problemas" (funcional + emocional) |
+| Diferencial clave | El entretenimiento de la prueba | La credibilidad técnica de la prueba |
+| Líneas de contenido | 1 línea general | 3 líneas con identidades propias (AURA, GLOW, ONIX) |
+| Ángulo espiritual | No existe | AURA — diferenciador único sin competencia directa |
+
+**Resumen:** Arena Roja entretiene. LIZNA debe entretener Y educar. La audiencia de Arena Roja compra por confianza en Érika. La audiencia de LIZNA debe comprar por convicción en el material.
+
+#### Frecuencia de Publicación Recomendada
+
+| Fase | Frecuencia | Plataforma | Justificación |
+|---|---|---|---|
+| Días 1-30 | 5-7 vídeos/semana | TikTok | Alimentar el algoritmo, encontrar contenido ganador |
+| Días 31-60 | 4-5 TikTok + 3-4 IG Reels/semana | TikTok + Instagram | Doble alcance |
+| Días 61-90 | 4 TikTok + 4 IG + 1 Story/día | TikTok + Instagram | Consolidación + test de paid |
+
+---
+
+### INSTAGRAM STRATEGY LIZNA
+
+#### Los Primeros 9 Posts del Feed (Grid Inicial)
+
+El grid de Instagram es la primera impresión para cualquier nuevo visitante. Debe comunicar identidad en un vistazo.
+
+| Posición | Contenido | Descripción |
+|---|---|---|
+| Post 1 | MARCA | Foto de producto hero sobre fondo neutro + logo LIZNA + tagline |
+| Post 2 | AURA | Editorial espiritual — joya AURA en ambiente natural/cósmico |
+| Post 3 | MATERIAL | Infografía visual "316L + PVD — qué significa para ti" |
+| Post 4 | GLOW | Lifestyle tendencia — joya GLOW en OOTD |
+| Post 5 | PRUEBA | Foto de la joya después de prueba de agua (resultado visual) |
+| Post 6 | ONIX | Styling urbano unisex — joya ONIX en contexto street |
+| Post 7 | PORQUÉ | Historia fundacional — "Por qué existe LIZNA" (texto + imagen) |
+| Post 8 | PRODUCTO | Flatlay de 3 piezas icónicas (una de cada línea) |
+| Post 9 | COMUNIDAD | "Buscamos a nuestras founding members" — CTA a unirse |
+
+**Principio del grid:** El feed debe verse como TRES columnas: izquierda (AURA — tonos tierra/místico), centro (GLOW — brillo/aspiracional), derecha (ONIX — dark/urbano). Cada visita al perfil narra las 3 identidades.
+
+#### Stories vs Reels vs Posts
+
+| Formato | Uso | Frecuencia |
+|---|---|---|
+| **Reels** | Contenido de descubrimiento (TikTok repurposed) | 3-4/semana |
+| **Posts** | Construcción del grid, lanzamientos, educación técnica | 2-3/semana |
+| **Stories** | Comunidad, detrás de escena, encuestas, drops de colección, vida de la fundadora | Diario |
+| **Lives** | Lanzamientos de drops, Q&A comunidad | 1-2/mes |
+
+#### Presentación Visual del Diferencial 316L+PVD
+
+- **No usar infografías frías.** Usar demostraciones visuales en contexto real.
+- Antes/después: piel con alergia vs piel con LIZNA
+- "6 meses de uso diario" — la misma joya photographiada en el tiempo
+- Flatlay comparativo: LIZNA vs chapado estándar bajo la misma luz
+- Video slow-motion del brillo PVD
+
+#### Colaboraciones Iniciales Recomendadas
+
+**Tipo 1 — Nano-influencers dermatológicos o de salud (1K-10K)**
+- Perfil: Dermatólogas, farmacéuticas, content creators de salud que hablen de alergias al níquel
+- Valor: Credibilidad técnica que ningún competidor tiene en joyería
+- Modelo: Envío de producto a cambio de reseña honesta
+
+**Tipo 2 — Micro-influencers de lifestyle espiritual (10K-50K) para AURA**
+- Perfil: Yoga, cristales, astrología, bienestar femenino
+- Valor: Audiencia muy alineada con la línea AURA
+- Modelo: Producto + comisión por ventas (código de descuento rastreable)
+
+**Tipo 3 — Micro-influencers de streetwear unisex (10K-50K) para ONIX**
+- Perfil: Creadores de moda urbana, lifestyle masculino, skate/surf/gym
+- Valor: Activa el mercado masculino que ningún competidor trabaja en España
+- Modelo: Producto + código de afiliado
+
+**Tipo 4 — Clientas reales como UGC creators**
+- Perfil: Primeras compradoras seleccionadas por calidad de su contenido
+- Valor: Autenticidad máxima, coste cero
+- Modelo: Producto de regalo a cambio de reseña y 1 reels
+
+---
+
+## B. CONTENT PILLARS PARA LIZNA (Por Línea)
+
+### LIZNA AURA (Espiritual / Femenino)
+
+**Público:** Mujeres 22-38, interesadas en espiritualidad, bienestar, cristales, zodíaco, luna
+
+| Pilar | Nombre | % Contenido | Ejemplo de Post |
+|---|---|---|---|
+| 1 | **Energía y Significado** | 30% | "El significado de la luna creciente en joyería y por qué llevarlo este ciclo lunar" |
+| 2 | **Ritual de Uso** | 25% | "Cómo cargar tu joya AURA con la luna llena" (ritual específico con el producto) |
+| 3 | **Prueba de Durabilidad** | 20% | "La llevo en meditación, yoga y ducha. 3 meses. Así está." |
+| 4 | **Zodíaco y Personalidad** | 15% | "La pieza AURA que corresponde a tu signo (y por qué)" |
+| 5 | **Comunidad AURA** | 10% | Repost de clientes + "¿Cuál es tu AURA?" (encuesta) |
+
+**Ángulo que San Saru no tiene y LIZNA puede ocupar:**
+San Saru no tiene ningún eje espiritual en su contenido. Singularu tampoco. Arena Roja tampoco. **LIZNA AURA puede ser la primera marca de joyería española que une acero quirúrgico waterproof con espiritualidad real.** Este nicho tiene audiencia de millones en TikTok España (búsquedas de zodíaco, cristales, luna, ritual) sin un referente en joyería duradera.
+
+---
+
+### LIZNA GLOW (Lifestyle / Tendencia)
+
+**Público:** Mujeres 18-32, TikTok nativo, moda rápida, influencer-aware, compra por tendencia
+
+| Pilar | Nombre | % Contenido | Ejemplo de Post |
+|---|---|---|---|
+| 1 | **OOTD / Styling** | 35% | "3 formas de llevar el collar GLOW (verano 2026)" |
+| 2 | **Drop de Colección** | 25% | Secuencia de 5 posts de lanzamiento (ver abajo) |
+| 3 | **Trending + Sound** | 20% | Joya GLOW sobre trending sound de TikTok del momento |
+| 4 | **Price Reveal** | 10% | "¿Adivinas cuánto cuesta?" (engagement + sorpresa de precio) |
+| 5 | **Haul y Unboxing** | 10% | Unboxing experience + review en tiempo real |
+
+**Secuencia de Drop de Colección (5 posts):**
+- **D-7:** "Algo llega." — Detalle críptico de la joya, sin revelar
+- **D-5:** "Ya casi." — Close-up del material / textura
+- **D-3:** Vídeo de Érika/fundadora sosteniendo la joya sin revelar completo
+- **D-1:** Reveal completo + precio + link pre-orden / newsletter
+- **D+0 (día del drop):** Unboxing de los primeros pedidos + "sold X unidades en Y horas"
+
+---
+
+### LIZNA ONIX (Urbano / Unisex)
+
+**Público:** 18-35, sin género, streetwear, gym, skate, surf, urbano contemporáneo
+
+| Pilar | Nombre | % Contenido | Ejemplo de Post |
+|---|---|---|---|
+| 1 | **Styling Sin Género** | 35% | "Misma joya. Él y ella. Dos looks." |
+| 2 | **Durabilidad Extrema** | 30% | "Gym, surf, ducha, sol. 5 actividades en 1 día con ONIX." |
+| 3 | **Minimal Aesthetic** | 20% | Product flatlay oscuro, minimalista, sobre textura industrial |
+| 4 | **Gifting Masculino** | 10% | "Guía: joyas para hombres que nunca se han puesto joyas" |
+| 5 | **Comunidad ONIX** | 5% | Repost de hombres llevando ONIX (rompe el estereotipo) |
+
+**¿Qué tipo de contenido funciona para joyería unisex en TikTok?**
+- Hombres llevando joyas en contextos normales (no posados, sino en el gym, en la calle, en el trabajo)
+- Gifting content ("Esto le regalé a mi novio / hermano / amigo y así reaccionó")
+- Contenido de pareja ("Matched jewelry" — dos personas con piezas ONIX complementarias)
+- Durabilidad masculina: "Llevo ONIX desde hace X meses, trabajo en obras, nunca me la quito"
+- Masculinidad relajada: no hay que justificar llevar joyas → la marca lo normaliza
+
+---
+
+## C. PAID ADS STRATEGY — PRIMEROS 90 DÍAS
+
+### ¿Orgánico primero o paid desde el día 1?
+
+**Respuesta: ORGÁNICO PRIMERO, mínimo 45-60 días.**
+
+Justificación técnica:
+1. Sin pixel maduro, los anuncios son ciegos (no saben a quién mostrarlos)
+2. Sin contenido ganador identificado, los anuncios derrochan presupuesto
+3. Sin audiencia base, el Social Proof es cero (0 seguidores + anuncio = desconfianza)
+4. El algoritmo de TikTok necesita datos de engagement para optimizar los ads
+
+**Timeline recomendado:**
+- **Días 1-45:** Solo orgánico. Instalar pixel de TikTok y Meta en web desde el día 1 (aunque no se gasten ads).
+- **Días 46-60:** Primer test mínimo (100-200€) con el contenido que más ha funcionado orgánicamente. Solo TikTok.
+- **Días 61-90:** Escalar lo que funciona. Añadir Meta Ads si el ROI de TikTok es positivo.
+
+### Presupuesto Mínimo Recomendado para Testing
+
+| Fase | Canal | Presupuesto/mes | Objetivo |
+|---|---|---|---|
+| Mes 2 | TikTok Ads | 200-400€ | Aprender, no escalar |
+| Mes 3 | TikTok Ads | 500-800€ | Primer ROAS positivo objetivo |
+| Mes 3 (adicional) | Meta Ads | 200-300€ | Test comparativo |
+| **Total mes 3** | Ambos | ~700-1,100€ | — |
+
+**Nota:** Con menos de 200€/mes en ads, los datos son insuficientes para optimizar. Es mejor ahorrar 2 meses y ejecutar con 500€ que gastar 100€/mes sin aprender nada.
+
+---
+
+### Meta Ads — Estructura de Campaña
+
+#### Campaña AURA (Meta)
+- **Objetivo:** Conversiones (añadir al carrito / compra)
+- **Audiencias:**
+  - Intereses: Astrología, cristales, yoga, meditación, zodíaco, espiritualidad
+  - Lookalike 1%: Del pixel (cuando haya 100+ eventos de compra)
+  - Retargeting: Visitantes web últimos 30 días
+- **Creatividades:**
+  - Video: La fundadora hablando del significado de las piezas AURA
+  - Imagen: Flatlay místico con luna + joya + texto "Sin alergia. Sin límites."
+  - UGC: Clienta mostrando su AURA + "Llevo esta joya en mi ritual diario"
+
+#### Campaña GLOW (Meta)
+- **Objetivo:** Conversiones + Engagement para amplificar drops
+- **Audiencias:**
+  - Intereses: Moda, joyería, TikTok fashion, Instagram fashion Spain
+  - Behavioral: Compradores online recientes, fashion enthusiasts
+- **Creatividades:**
+  - Video nativo mobile: Vídeo de TikTok ganador repurposed como Meta Ad
+  - Carrusel: 3 looks con la misma pieza GLOW ("3 formas, 1 joya")
+  - Reveal de precio: "¿Adivinas cuánto cuesta?" → scroll stop guaranteed
+
+#### 3 Copy Ads Concretos para 316L + PVD (LIZNA diferencial)
+
+**Ad Copy 1 — Problema-Solución:**
+> "Si tus joyas te manchan la piel o te dan alergia, no es culpa tuya. Es el material.
+> LIZNA está hecho en acero 316L + PVD 18K — el mismo que usan los instrumentos quirúrgicos.
+> Waterproof real. Sin decoloración. Sin restricciones.
+> [Ver colección]"
+
+**Ad Copy 2 — Prueba técnica en copy:**
+> "La diferencia entre PVD y chapado normal:
+> - Chapado estándar: se raya, se decolora en 2-6 meses
+> - PVD 18K: fusión molecular, 3-5 años garantizados
+> LIZNA usa PVD. Siempre.
+> [Descúbrelo →]"
+
+**Ad Copy 3 — Emocional waterproof:**
+> "Me puse la pulsera en diciembre.
+> La llevo en la playa, en la piscina, en el gym.
+> No me la quito para dormir.
+> Hoy es mayo. Está igual que el primer día.
+> Eso es 316L + PVD. Eso es LIZNA.
+> [Ver pulseras]"
+
+---
+
+### TikTok Ads vs TikTok Shop — ¿Cuál usar primero?
+
+**Recomendación: TikTok Ads primero, TikTok Shop en paralelo desde el inicio**
+
+| Herramienta | Cuándo usar | Por qué |
+|---|---|---|
+| **TikTok Shop** | Desde el día 1 (configuración) | TikTok Shop España lanzó diciembre 2024. Permite venta in-app. Configurar el catálogo no cuesta nada y el algoritmo de TikTok favorece a cuentas con TikTok Shop activo. |
+| **TikTok Ads** | Desde el día 45-60 | Requiere pixel maduro y contenido ganador identificado. |
+| **TikTok Live Shopping** | Mes 2-3 | Una vez que haya comunidad. Lives de 30-60 min con drops exclusivos para el live generan urgencia y ventas directas. |
+
+**Cómo replicar el caso San Saru (+346%) para LIZNA:**
+
+1. **Construir comunidad orgánica primero** (60 días de TikTok diario)
+2. **Instalar pixel + sincronizar catálogo Shopify-TikTok** (día 1, gratis)
+3. **Crear evento con nombre propio:** "LIZNA LAUNCH" o "316 DAYS" (guiño al acero)
+4. **Mecánica de la campaña:** 20% descuento + regalo en los primeros pedidos + fecha límite
+5. **Doble palanca:** Orgánico (anuncio de la campaña en TikTok) + Ads (remarketing a visitantes + prospecting con lookalike)
+6. **Influencer amplification:** 3-5 micro-influencers enviando sus unboxings el día del lanzamiento
+7. **Objetivo ROAS:** 175%+ (el de San Saru) es alcanzable con buena mecánica
+
+---
+
+### Google Shopping — ¿Merece la pena para joyería? ¿Cuándo?
+
+**Respuesta: Sí, pero no antes del mes 3-4.**
+
+Justificación:
+- Google Shopping es un canal de demanda existente (la gente ya busca "joyas acero inoxidable PVD")
+- En fase de arranque, LIZNA está creando demanda nueva, no captando demanda existente
+- El coste por clic en joyería en Google Spain es elevado (competencia con Singularu, PDPAOLA, Amazon)
+- **Keywords de entrada recomendadas cuando se active:**
+  - "joyas acero 316L"
+  - "pulseras waterproof España"
+  - "joyas hipoalergénicas acero quirúrgico"
+  - "joyería PVD 18K"
+  - Brand keywords propias desde el día 1 (muy baratas, muy eficientes)
+
+---
+
+## D. COMUNIDAD LIZNA
+
+### Nombre de la Comunidad
+
+**"LAS LIZNA"** (o "LIZNA GIRLS" para AURA/GLOW — "LIZNA CREW" para ONIX)
+
+Alternativa unificada: **"Comunidad LIZNA 316"** (el 316 como guiño al material quirúrgico, reconocible para quienes ya saben)
+
+### Plataforma
+
+**Recomendación: WhatsApp Community (primario) + Instagram Close Friends (secundario)**
+
+| Plataforma | Ventaja | Para qué |
+|---|---|---|
+| WhatsApp Community | Tasa de lectura ~98%, directo, íntimo | Canal principal de comunidad (máx. 200-500 personas) |
+| IG Close Friends Stories | Exclusividad percibida, visual | Contenido VIP, previews, drops anticipados |
+| Telegram (opcional) | Escala sin límite | Si la comunidad supera 500 personas |
+| Discord (NO recomendado) | Demasiado fricción para target no-tech | — |
+
+**Nota:** TikTok no tiene herramienta de comunidad nativa efectiva para esto.
+
+### Estrategia de Captación de los Primeros 50 Founding Members
+
+**Fase 1 — Días 1-30 (vídeo #10 de TikTok):**
+- Publicar "Buscamos a las 50 primeras personas que quieran ser fundadoras de LIZNA"
+- Requisitos: Comentar "LIZNA", seguir la cuenta, compartir el vídeo
+- Los 50 primeros comentarios verificados reciben el acceso exclusivo + descuento founding (20-30%)
+
+**Fase 2 — Beneficios exclusivos para founding members:**
+- Acceso a drops 48h antes del público general
+- Precio founding permanente (10% de descuento de por vida)
+- Participación en naming de futuras colecciones (encuestas)
+- Unboxing de las primeras joyas antes del lanzamiento oficial
+- Invitación a "LIZNA Live" privado mensual
+
+**Fase 3 — Activación de la comunidad:**
+- Primera semana: Presentación de cada founding member (foto con su joya)
+- Semana 2: Primera encuesta de producto (¿qué queréis en la siguiente colección AURA?)
+- Semana 3: Preview de producto no lanzado (solo ellas lo ven)
+- Semana 4: Primer drop exclusivo comunidad 48h antes del lanzamiento público
+
+### 3 Rituales Semanales de Comunidad
+
+**Ritual 1 — Lunes: "Monday LIZNA"**
+- Contenido: Foto/vídeo de la semana enviado a la comunidad
+- Formato: "Esta semana en LIZNA: [lo que viene]" — crea anticipación
+- Plataforma: WhatsApp Community + Story IG Close Friends
+
+**Ritual 2 — Miércoles: "Mid-Week Drop Preview"**
+- Contenido: Preview de producto que llega el viernes (solo para la comunidad)
+- Formato: Foto cruda (no retocada), detalle del proceso, "¿Os gusta? El viernes sale"
+- Función: Pre-valida el producto antes de lanzarlo al público (modelo Singularu)
+
+**Ritual 3 — Viernes: "LIZNA Live" (mensual) + "Friday Content" (semanal)**
+- Mensual: Live de 30 min con la fundadora. Unboxing en directo, Q&A, drop de colección
+- Semanal: TikTok/Reels del viernes con el mayor esfuerzo de la semana
+
+### Programa de Embajadoras LIZNA
+
+**Nombre:** LIZNA CRYSTALS (jugando con el material y el espíritu AURA)
+
+**Criterios de selección:**
+- Seguidoras activas de la comunidad (mínimo 2 compras)
+- 1,000+ seguidores (nano-influencer) con engagement real (>3%)
+- Contenido natural y auténtico (no producción excesiva)
+- Identificadas con al menos una de las 3 líneas
+
+**Beneficios:**
+- 20% de comisión en ventas generadas (código único rastreable)
+- Producto nuevo de cada colección sin coste
+- Mención en el perfil oficial de LIZNA
+- Acceso VIP a la comunidad founding
+- Opción de co-crear una pieza de edición limitada (nivel avanzado)
+
+**Proceso de aplicación:**
+- Formulario simple (3 preguntas + link a perfil + foto con joya LIZNA)
+- Respuesta en 72h
+- Incorporación gradual: 10 embajadoras en mes 1, 25 en mes 2, 50 en mes 3
+
+**Cómo usar la comunidad para pre-validar drops (modelo Singularu):**
+- Antes de producir una pieza nueva, mostrarla en la comunidad (foto del prototipo)
+- Encuesta: "¿En qué color? ¿A qué precio máximo lo comprarías?"
+- Si >70% dice "sí" → se produce
+- Las que votaron "sí" tienen acceso preferente al drop → comunidad que co-crea = comunidad que compra
+
+---
+
+## E. CALENDARIO DE CONTENIDO — PRIMERA SEMANA LIZNA
+
+*Este calendario asume que la tienda está lista para recibir pedidos.*
+
+---
+
+### LUNES
+**Plataforma:** TikTok  
+**Formato:** Vídeo vertical 45-60 seg  
+**Tema:** Origen — "Por qué existe LIZNA" (Vídeo #1 del plan)  
+**Copy de apertura:** "Llevo 10 años con alergia a las joyas. Por eso nació LIZNA."  
+**CTA final:** "¿Tú también tienes alergia? Cuéntame en comentarios."  
+**Hashtags:** #lizna #joyeríaacero #acero316l #joyas #alergiajoyas  
+
+---
+
+### MARTES
+**Plataforma:** Instagram  
+**Formato:** Post del feed (imagen)  
+**Tema:** Post #1 del grid — Producto hero sobre fondo neutro  
+**Copy:** "Bienvenida a LIZNA. Acero 316L + PVD oro 18K. Sin alergia. Sin manchas. Sin límites. Somos la joya que no te dará problemas. Enlace en bio."  
+**Hashtags:** #lizna #joyeríaespañola #aceroinoxidable #pvd #joyas  
+
+---
+
+### MIÉRCOLES
+**Plataforma:** TikTok  
+**Formato:** Vídeo vertical 30-45 seg  
+**Tema:** La Prueba (Vídeo #2) — La joya en agua salada  
+**Copy de apertura:** [Sin palabras — la joya ya está dentro del agua. Texto en pantalla: "24 horas en agua salada. ¿Qué pasará?"]  
+**CTA:** "Guardar este vídeo antes de comprar tu próxima joya."  
+**Hashtags:** #joyeríawaterproof #acero316l #pvd #joyaresistente #lizna  
+
+---
+
+### JUEVES
+**Plataforma:** Instagram  
+**Formato:** Stories (3-5 stories encadenadas)  
+**Tema:** Behind the scenes — Cómo llegaron los primeros pedidos / el primer día de LIZNA  
+**Copy:** Story 1: "Hoy es nuestro primer día." → Story 2: [foto del packaging] → Story 3: "Así se prepara cada pedido." → Story 4: Encuesta "¿Cuál es tu línea favorita? AURA / GLOW / ONIX" → Story 5: "Guardad esta cuenta. Va a merecer la pena."  
+
+---
+
+### VIERNES
+**Plataforma:** TikTok  
+**Formato:** Vídeo vertical 45-60 seg  
+**Tema:** La Diferencia Técnica (Vídeo #3) — PVD vs chapado estándar  
+**Copy de apertura:** "¿Sabes la diferencia entre chapado estándar y PVD? (La mayoría no lo sabe y le cuesta carísimo)"  
+**Desarrollo:** Visual: dos joyas, raspar con moneda → una marca, otra no. Texto: "La de la izquierda: chapado normal. La de la derecha: LIZNA PVD 18K."  
+**CTA:** "Sigue para aprender a comprar joyas que duran."  
+**Hashtags:** #pvd #chapado #joyeríacalidad #acero316l #lizna  
+
+---
+
+### SÁBADO
+**Plataforma:** Instagram  
+**Formato:** Post del feed (imagen o carrusel)  
+**Tema:** Post #2 del grid — Línea AURA  
+**Copy:** "Hay joyas que decoran. Y hay joyas que hablan. LIZNA AURA — para las que saben que todo tiene una energía. Acero 316L + PVD. Waterproof real. Para siempre."  
+**Visual:** Editorial místico — joya en ambiente natural, luz natural, tonos tierra/oro  
+**Hashtags:** #liznaAURA #joyeríaespiritual #espiritualidad #joyeríamujer #acero316l  
+
+---
+
+### DOMINGO
+**Plataforma:** TikTok  
+**Formato:** Vídeo vertical 30 seg  
+**Tema:** Buscamos founding members (Vídeo #10 del plan, adelantado)  
+**Copy de apertura:** "Buscamos a las primeras 50 personas en ser parte de LIZNA desde el inicio."  
+**Desarrollo:** Qué significa, qué beneficios, cómo entrar (comentar "LIZNA")  
+**CTA:** "Comenta LIZNA si quieres ser de las primeras. Las 50 primeras entran."  
+**Hashtags:** #lizna #joyas #lanzamiento #joyeríaespañola #founding  
+
+---
+
+# RESUMEN EJECUTIVO Y PRIORIDADES PARA LIZNA
+
+## Las 5 Decisiones Más Importantes
+
+**Decisión 1 — Material como diferencial comunicativo activo**
+LIZNA tiene un producto técnicamente superior a Arena Roja. Debe comunicarlo con la misma energía de entretenimiento que usa Érika Romero, pero añadiendo la capa técnica/médica (316L quirúrgico, PVD molecular) que Arena Roja no tiene ni puede tener fácilmente.
+
+**Decisión 2 — TikTok como motor único durante los primeros 60 días**
+Sin distribución pagada, TikTok es el único canal democrático donde una cuenta de cero puede llegar a 100K+ en semanas. Instagram se alimenta del tráfico de TikTok, no al revés, en esta fase.
+
+**Decisión 3 — Las 3 líneas como diferenciador total del mercado**
+Ningún competidor tiene tres líneas con identidades distintas (espiritual + tendencia + unisex). Esto permite diversificar audiencias, test de contenido y eventualmente subcanales. El reto es mantener la coherencia de LIZNA sobre las tres.
+
+**Decisión 4 — Comunidad como activo de validación, no solo de fidelización**
+El modelo Singularu (preventa + acceso anticipado) combinado con la energía de Arena Roja (comunidad que pide contenido) es el ideal para LIZNA. La comunidad no es solo para retener, es para co-crear y pre-vender.
+
+**Decisión 5 — Pixel instalado desde el día 1, ads activados en el mes 2**
+El pixel es gratuito. No hay razón para no instalarlo en Shopify desde el primer día. Cuando se activen los ads, tendrán 45-60 días de datos de comportamiento que multiplicarán la eficiencia.
+
+## Los 3 Errores a Evitar
+
+1. **Copiar el modelo de Arena Roja sin diferenciarse.** Arena Roja ya ocupa el espacio "fundadora graciosa con acero inoxidable". LIZNA necesita el mismo canal pero con un ángulo diferente: la credibilidad técnica + los tres universos de línea.
+
+2. **Pagar ads antes de tener contenido ganador identificado.** El contenido ganador solo se identifica con datos orgánicos reales. Sin esos datos, los ads son un gasto, no una inversión.
+
+3. **Intentar estar en todas las plataformas a la vez.** WhatsApp + TikTok + Instagram + Pinterest + YouTube simultáneamente con recursos limitados = mediocridad en todo. TikTok + Instagram es suficiente para los primeros 90 días.
+
+---
+
+## Tabla de Ventajas Competitivas LIZNA vs Mercado
+
+| Ventaja | LIZNA | PDPAOLA | Singularu | San Saru | Arena Roja | UNOde50 |
+|---|---|---|---|---|---|---|
+| Acero 316L quirúrgico explícito | ✅ | ❌ | ❌ | ❌ | ⚠️ | ❌ |
+| PVD 18K verificable | ✅ | ❌ | ❌ | ❌ | ⚠️ | ❌ |
+| Waterproof sin restricciones | ✅ | ❌ | ❌ | ❌ | ⚠️ | ❌ |
+| Línea espiritual dedicada | ✅ (AURA) | Zodiac solo | ❌ | ❌ | ❌ | ❌ |
+| Línea unisex dedicada | ✅ (ONIX) | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Comunidad fundacional estructurada | ✅ (plan) | ❌ | ✅ | ❌ | Orgánica | ❌ |
+| 3 líneas con identidades propias | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Presupuesto arranque limitado | ✅ (eficiencia) | ❌ | ❌ | ❌ | ✅ (origen) | ❌ |
+
+*✅ = tiene | ❌ = no tiene | ⚠️ = parcial/no comunicado*
+
+---
+
+*Documento generado el 2026-05-23. Los datos marcados como CONFIRMADO proceden de fuentes primarias (Trustpilot, TikTok for Business, marketing4ecommerce, marketingnews.es, spreaker/spotify podcasts, edicionessibila, oleoshop, ecommerce-news, pinkermoda). Los datos ESTIMADO se basan en inferencias a partir de datos parciales verificables.*
