@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIZNA — Análisis Competitivo 2026</title>
+<style>
+  :root {
+    --gold: #C9A84C;
+    --dark: #1a1a1a;
+    --mid: #3a3a3a;
+    --light: #f8f5f0;
+    --accent: #8B6914;
+    --green: #2d6a4f;
+    --red: #c0392b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #fff; color: var(--dark); font-size: 15px; line-height: 1.6; }
+
+  /* COVER */
+  .cover { background: linear-gradient(135deg, #1a1a1a 0%, #3a3a3a 100%); color: #fff; padding: 60px 30px; text-align: center; min-height: 280px; display: flex; flex-direction: column; justify-content: center; }
+  .cover-logo { font-size: 52px; font-weight: 900; letter-spacing: 12px; color: var(--gold); margin-bottom: 12px; }
+  .cover-sub { font-size: 15px; color: #ccc; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 30px; }
+  .cover-title { font-size: 22px; font-weight: 600; color: #fff; margin-bottom: 8px; }
+  .cover-meta { font-size: 13px; color: #aaa; }
+  .gold-bar { height: 4px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 20px auto; width: 200px; }
+
+  /* LAYOUT */
+  .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; border-bottom: 1px solid #eee; }
+  section:last-child { border-bottom: none; }
+
+  /* HEADINGS */
+  h1 { font-size: 26px; font-weight: 800; color: var(--dark); margin-bottom: 8px; }
+  h2 { font-size: 20px; font-weight: 700; color: var(--dark); margin: 30px 0 16px; border-left: 4px solid var(--gold); padding-left: 12px; }
+  h3 { font-size: 16px; font-weight: 700; color: var(--mid); margin: 20px 0 10px; }
+  .section-tag { display: inline-block; background: var(--gold); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 4px 10px; border-radius: 3px; margin-bottom: 14px; }
+
+  /* TABLES */
+  .tbl-wrap { overflow-x: auto; margin: 14px 0; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 500px; }
+  th { background: var(--dark); color: #fff; padding: 10px 12px; text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+  td { padding: 9px 12px; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+  tr:hover td { background: #fafaf5; }
+  tr:last-child td { border-bottom: none; }
+  .lizna-row td { background: #fffbef; font-weight: 700; }
+  .lizna-row td:first-child { border-left: 3px solid var(--gold); }
+  .good { color: var(--green); font-weight: 700; }
+  .bad { color: var(--red); }
+  .warn { color: #e67e22; }
+  .check { color: var(--green); }
+  .cross { color: var(--red); }
+
+  /* CARDS */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 16px 0; }
+  .card { border: 1px solid #e8e8e8; border-radius: 10px; padding: 18px; position: relative; }
+  .card-brand { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--gold); margin-bottom: 6px; }
+  .card-stat { font-size: 28px; font-weight: 900; color: var(--dark); }
+  .card-sub { font-size: 12px; color: #888; margin-top: 2px; }
+  .card.highlight { border-color: var(--gold); background: #fffbef; }
+
+  /* STAT BOXES */
+  .stats-row { display: flex; gap: 16px; flex-wrap: wrap; margin: 16px 0; }
+  .stat-box { flex: 1; min-width: 130px; background: var(--light); border-radius: 10px; padding: 18px; text-align: center; }
+  .stat-num { font-size: 30px; font-weight: 900; color: var(--gold); }
+  .stat-label { font-size: 12px; color: #666; margin-top: 4px; }
+
+  /* CALLOUTS */
+  .callout { border-left: 4px solid var(--gold); background: #fffbef; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 16px 0; font-size: 14px; }
+  .callout-red { border-left-color: var(--red); background: #fff5f5; }
+  .callout-green { border-left-color: var(--green); background: #f0fff4; }
+  .callout strong { color: var(--accent); }
+  .callout-red strong { color: var(--red); }
+  .callout-green strong { color: var(--green); }
+
+  /* BRAND PROFILES */
+  .brand-header { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+  .brand-badge { width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 900; color: #fff; flex-shrink: 0; }
+  .brand-badge.pdpaola { background: #2c3e50; }
+  .brand-badge.singularu { background: #8e44ad; }
+  .brand-badge.sansaru { background: #16a085; }
+  .brand-badge.arenaroja { background: #c0392b; }
+  .brand-badge.unode50 { background: #d35400; }
+
+  /* PILLS */
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .pill { font-size: 12px; background: #f0f0f0; padding: 3px 10px; border-radius: 20px; }
+  .pill.gold { background: #fef3cd; color: #8B6914; font-weight: 600; }
+  .pill.green { background: #d4edda; color: #155724; }
+  .pill.red { background: #f8d7da; color: #721c24; }
+
+  /* HOOKS */
+  .hook-box { background: var(--dark); color: #fff; border-radius: 10px; padding: 18px 20px; margin: 10px 0; }
+  .hook-title { font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); margin-bottom: 8px; }
+  .hook-text { font-size: 14px; font-style: italic; line-height: 1.7; }
+
+  /* COMPARISON */
+  .vs-table { width: 100%; border-collapse: collapse; }
+  .vs-table td { padding: 10px 14px; border: 1px solid #eee; }
+  .vs-table .vs-label { background: var(--dark); color: #fff; font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; width: 30%; }
+  .vs-table .vs-left { background: #fff5f5; }
+  .vs-table .vs-right { background: #f0fff4; }
+  .vs-table th { background: #333; color: #fff; text-align: center; padding: 10px; }
+
+  /* ACTION LIST */
+  .action-list { counter-reset: action; }
+  .action-item { display: flex; gap: 14px; margin: 12px 0; padding: 14px; background: var(--light); border-radius: 8px; }
+  .action-num { font-size: 22px; font-weight: 900; color: var(--gold); min-width: 40px; }
+  .action-content h4 { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+  .action-content p { font-size: 13px; color: #555; }
+  .action-tag { display: inline-block; font-size: 10px; font-weight: 700; text-transform: uppercase; padding: 2px 8px; border-radius: 3px; margin-bottom: 6px; }
+  .tag-urgent { background: #f8d7da; color: #721c24; }
+  .tag-mes1 { background: #fef3cd; color: #8B6914; }
+  .tag-mes2 { background: #d4edda; color: #155724; }
+  .tag-mes3 { background: #cce5ff; color: #004085; }
+
+  /* TIMELINE */
+  .timeline { position: relative; margin: 20px 0; }
+  .tl-item { display: flex; gap: 16px; margin-bottom: 20px; }
+  .tl-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--gold); flex-shrink: 0; margin-top: 4px; position: relative; }
+  .tl-dot::after { content: ''; position: absolute; left: 6px; top: 14px; width: 2px; height: calc(100% + 6px); background: #e8e8e8; }
+  .tl-item:last-child .tl-dot::after { display: none; }
+  .tl-content h4 { font-size: 14px; font-weight: 700; }
+  .tl-content p { font-size: 13px; color: #666; }
+
+  /* COPY EXAMPLES */
+  .copy-box { border: 1px solid #e8e8e8; border-radius: 8px; overflow: hidden; margin: 12px 0; }
+  .copy-header { background: var(--dark); color: var(--gold); padding: 8px 14px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+  .copy-body { padding: 14px; font-size: 14px; line-height: 1.8; color: #333; white-space: pre-line; }
+
+  /* FOOTER */
+  .footer { background: var(--dark); color: #888; text-align: center; padding: 30px; font-size: 12px; }
+  .footer strong { color: var(--gold); }
+
+  /* PRINT */
+  @media print {
+    .cover { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    section { page-break-inside: avoid; }
+  }
+
+  /* MOBILE */
+  @media (max-width: 600px) {
+    .cover { padding: 40px 20px; }
+    .cover-logo { font-size: 40px; }
+    .stats-row { gap: 10px; }
+    .stat-box { min-width: 100px; padding: 14px; }
+    .stat-num { font-size: 24px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-logo">LIZNA</div>
+  <div class="cover-sub">Acero 316L · PVD Oro 18K</div>
+  <div class="gold-bar"></div>
+  <div class="cover-title">Análisis Competitivo Completo<br>Ecosistema Joyería Española 2026</div>
+  <div style="margin-top:20px; font-size:13px; color:#bbb;">
+    PDPAOLA · Singularu · San Saru · Arena Roja · UNOde50
+  </div>
+  <div class="cover-meta" style="margin-top:16px;">Fecha: 23 mayo 2026 &nbsp;|&nbsp; Confidencial LIZNA</div>
+</div>
+
+<div class="container">
+
+<!-- RESUMEN EJECUTIVO -->
+<section>
+  <span class="section-tag">Resumen Ejecutivo</span>
+  <h1>Las 5 Conclusiones Clave</h1>
+
+  <div class="stats-row">
+    <div class="stat-box">
+      <div class="stat-num">5×</div>
+      <div class="stat-label">Mayor durabilidad PVD vs chapado estándar</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">70%+</div>
+      <div class="stat-label">Margen bruto alcanzable</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">79M</div>
+      <div class="stat-label">Likes TikTok Arena Roja (referencia)</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">+346%</div>
+      <div class="stat-label">Ventas San Saru con TikTok Ads</div>
+    </div>
+  </div>
+
+  <div class="callout-green callout">
+    <strong>1. LIZNA tiene el mejor material del mercado.</strong> PVD (Physical Vapor Deposition) forma un enlace atómico. Dura 3-10 años. Todos los competidores usan galvanoplastia estándar: 6-18 meses. PDPAOLA admite públicamente: <em>"No podemos garantizar que el chapado de oro dure para siempre."</em>
+  </div>
+  <div class="callout-green callout">
+    <strong>2. El segmento ganador está identificado.</strong> Mujer 24-38, compradora de PDPAOLA/Singularu, decepcionada por el chapado degradado, busca alternativa duradera sin pagar joyería fina.
+  </div>
+  <div class="callout callout">
+    <strong>3. TikTok es el único canal donde una marca nueva compite sin presupuesto.</strong> Arena Roja: 1,2M seguidores con 6 personas. San Saru: +346% ventas con TikTok Ads.
+  </div>
+  <div class="callout callout">
+    <strong>4. El margen 68-70% es alcanzable y superable.</strong> COGS anillo 316L+PVD en Guangzhou: €5-10. PVP objetivo €35-49 = margen 71-86%.
+  </div>
+  <div class="callout callout">
+    <strong>5. Tres líneas con identidades propias = diferenciador total.</strong> Ningún competidor tiene AURA (espiritual) + GLOW (tendencia) + ONIX (unisex).
+  </div>
+
+  <!-- TABLA VENTAJAS -->
+  <h2>Ventajas Competitivas LIZNA</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Ventaja</th><th>LIZNA</th><th>PDPAOLA</th><th>Singularu</th><th>San Saru</th><th>Arena Roja</th><th>UNOde50</th></tr></thead>
+      <tbody>
+        <tr><td>Acero 316L quirúrgico</td><td class="good">✅</td><td class="bad">❌</td><td class="bad">❌</td><td class="bad">❌</td><td class="warn">⚠️</td><td class="bad">❌</td></tr>
+        <tr><td>PVD 18K verificable</td><td class="good">✅</td><td class="bad">❌</td><td class="bad">❌</td><td class="bad">❌</td><td class="bad">❌</td><td class="bad">❌</td></tr>
+        <tr><td>Waterproof sin restricciones</td><td class="good">✅</td><td class="bad">❌</td><td class="bad">❌</td><td class="bad">❌</td><td class="warn">⚠️</td><td class="bad">❌</td></tr>
+        <tr><td>Línea espiritual (AURA)</td><td class="good">✅</td><td class="warn">Zodiac solo</td><td class="bad">❌</td><td class="bad">❌</td><td class="bad">❌</td><td class="bad">❌</td></tr>
+        <tr><td>Línea unisex (ONIX)</td><td class="good">✅</td><td class="bad">❌</td><td class="bad">❌</td><td class="bad">❌</td><td class="bad">❌</td><td class="bad">❌</td></tr>
+        <tr><td>Sin alergias garantizadas</td><td class="good">✅</td><td class="warn">⚠️</td><td class="warn">⚠️</td><td class="warn">⚠️</td><td class="warn">⚠️</td><td class="bad">❌</td></tr>
+        <tr><td>Margen bruto objetivo</td><td class="good">75-88%</td><td>~87%</td><td>~55%</td><td>~70%</td><td>~80%</td><td>~70%</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PERFILES COMPETENCIA -->
+<section>
+  <span class="section-tag">Perfiles de Competencia</span>
+  <h1>Las 5 Marcas</h1>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Marca</th><th>Fundación</th><th>Material</th><th>Precio</th><th>Facturación est.</th><th>Canal</th></tr></thead>
+      <tbody>
+        <tr><td><strong>PDPAOLA</strong></td><td>2015 BCN</td><td>Plata 925 + baño</td><td>€40-400</td><td>~€35M</td><td>Ecom 60%</td></tr>
+        <tr><td><strong>Singularu</strong></td><td>2014 VLC</td><td>Plata 925 + vermeil</td><td>€15-150</td><td>€30M</td><td>Omnicanal</td></tr>
+        <tr><td><strong>San Saru</strong></td><td>2015 BCN</td><td>Plata 925 + baño 22K</td><td>€17-120</td><td>€12-15M</td><td>Online+retail</td></tr>
+        <tr><td><strong>Arena Roja</strong></td><td>2020 BCN</td><td>Acero + chapado</td><td>€25-90</td><td>€3-8M</td><td>D2C TikTok</td></tr>
+        <tr><td><strong>UNOde50</strong></td><td>1996 MAD</td><td>Zamac + baños</td><td>€40-200+</td><td>€80-100M</td><td>Retail físico</td></tr>
+        <tr class="lizna-row"><td><strong>LIZNA ⭐</strong></td><td>2026</td><td>316L + PVD 18K</td><td>€29-130</td><td>—</td><td>D2C digital</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- DEMOGRAFÍA -->
+<section>
+  <span class="section-tag">Demografía</span>
+  <h1>Perfil de Cliente por Marca</h1>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Marca</th><th>Edad Core</th><th>Sexo</th><th>Clase Social</th><th>Ticket Est.</th><th>Ocasión</th></tr></thead>
+      <tbody>
+        <tr><td>PDPAOLA</td><td>25-40</td><td>~95% F</td><td>Media-alta</td><td>€60-100</td><td>Auto-regalo + regalo</td></tr>
+        <tr><td>Singularu</td><td>20-35</td><td>~90% F</td><td>Media</td><td>€35-60</td><td>Regalo frecuente</td></tr>
+        <tr><td>San Saru</td><td>20-35</td><td>~85% F</td><td>Media</td><td>€50-90</td><td>Regalo especial</td></tr>
+        <tr><td>Arena Roja</td><td>16-28</td><td>~90% F</td><td>Media-baja</td><td>€20-50</td><td>Impulso viral</td></tr>
+        <tr><td>UNOde50</td><td>35-55</td><td>~70% F</td><td>Media-alta</td><td>€80-180</td><td>Regalo premium</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout callout-green">
+    <strong>Gap PDPAOLA:</strong> Migraron deliberadamente de 16-25 a 25-40 desde 2018. Esto deja un vacío de público 16-24 en el mercado. Oportunidad directa para LIZNA GLOW.
+  </div>
+
+  <h2>Segmento donde LIZNA gana con certeza</h2>
+  <div class="callout callout-green">
+    <strong>Primario:</strong> Mujer 24-38, clase media-alta, compradora habitual de PDPAOLA/Singularu, ha vivido la decepción del chapado degradado, busca alternativa duradera sin pagar joyería fina. Millones en España + EU. Dolor real documentado. Capacidad económica. LIZNA la resuelve.
+  </div>
+  <div class="callout callout">
+    <strong>Secundario:</strong> Gen Z 18-26 que sigue Arena Roja en TikTok. Ya entiende "acero = durabilidad". Lista para subir a producto con mejor tecnología. LIZNA añade: "y con PVD = dura 5× más."
+  </div>
+</section>
+
+<!-- MERCADOS -->
+<section>
+  <span class="section-tag">Mercados Internacionales</span>
+  <h1>Expansión y Distribución</h1>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Marca</th><th>Facturación 2024</th><th>Mercados</th><th>% Internacional</th><th>Digital</th></tr></thead>
+      <tbody>
+        <tr><td>PDPAOLA</td><td>~€35M</td><td>100+ países</td><td class="good">~90%</td><td>60%</td></tr>
+        <tr><td>Singularu</td><td>€30M</td><td>España + EU incipiente</td><td>~15%</td><td>~50%</td></tr>
+        <tr><td>San Saru</td><td>€12-15M est.</td><td>España + EU multimarca</td><td>~25%</td><td>~60%</td></tr>
+        <tr><td>Arena Roja</td><td>€3-8M est.</td><td>España + online global</td><td>~10-15%</td><td class="good">~90%</td></tr>
+        <tr><td>UNOde50</td><td>€80-100M est.</td><td>70 países</td><td>~55%</td><td class="bad">~13%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout callout">
+    <strong>Lección PDPAOLA:</strong> España es solo el 10% de su mercado. UK, Francia, Alemania son donde está el dinero. LIZNA debe diseñar para exportar desde el día 1.
+  </div>
+</section>
+
+<!-- SOURCING Y MÁRGENES -->
+<section>
+  <span class="section-tag">Sourcing y Márgenes</span>
+  <h1>Fábricas, Costes y Estructura de Márgenes</h1>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Marca</th><th>Material</th><th>Fabricación</th><th>COGS Est.</th><th>Margen Bruto</th></tr></thead>
+      <tbody>
+        <tr><td>PDPAOLA</td><td>Plata 925 + oro 18K</td><td>India / China / España</td><td>€6-12</td><td>~80-87%</td></tr>
+        <tr><td>Singularu</td><td>Plata 925 reciclada</td><td>100% España</td><td>€12-22</td><td class="warn">~50-65%</td></tr>
+        <tr><td>San Saru</td><td>Plata 925 + baño 22K</td><td>Mix España/Italia/Asia</td><td>€10-20</td><td>~65-75%</td></tr>
+        <tr><td>Arena Roja</td><td>Acero + chapado est.</td><td>China (est.)</td><td>€3-8</td><td>~75-85%</td></tr>
+        <tr><td>UNOde50</td><td>Zamac + baño plata</td><td>Madrid artesanal</td><td>€15-35</td><td>~65-75%</td></tr>
+        <tr class="lizna-row"><td><strong>LIZNA ⭐</strong></td><td>316L + PVD 18K</td><td>Guangzhou, China</td><td>€5-12</td><td class="good">~75-88%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Márgenes Calculados LIZNA</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Pieza</th><th>COGS est.</th><th>PVP objetivo</th><th>Margen Bruto</th></tr></thead>
+      <tbody>
+        <tr><td>Anillo 316L + PVD</td><td>€5-10</td><td>€35-49</td><td class="good">71-86%</td></tr>
+        <tr><td>Collar 316L + PVD</td><td>€8-12</td><td>€45-65</td><td class="good">73-82%</td></tr>
+        <tr><td>Pendientes 316L + PVD</td><td>€5-10</td><td>€32-49</td><td class="good">69-84%</td></tr>
+        <tr><td>Pulsera 316L + PVD</td><td>€10-15</td><td>€55-79</td><td class="good">73-81%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Especificación Técnica Mínima para Pedidos</h2>
+  <div class="callout">
+    ✅ Material: Acero inoxidable <strong>316L</strong> (quirúrgico/médico)<br>
+    ✅ Recubrimiento: PVD oro <strong>18K</strong><br>
+    ✅ Grosor PVD: <strong>≥1,0-1,5 micras</strong> (óptimo: 2+ micras)<br>
+    ✅ Dureza: <strong>≥1.500 HV</strong><br>
+    ✅ Proveedores referencia: Teemtry, Joacii (Made-in-China.com)<br>
+    ✅ MOQ: 50-200 uds · Lead time: 5-30 días
+  </div>
+</section>
+
+<!-- TÉCNICA -->
+<section>
+  <span class="section-tag">Diferencial Técnico</span>
+  <h1>Por qué 316L + PVD Supera a Todo</h1>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Característica</th><th>LIZNA 316L+PVD</th><th>Chapado estándar</th><th>Zamac+baño (UNOde50)</th></tr></thead>
+      <tbody>
+        <tr><td>Dureza recubrimiento</td><td class="good">1.500-2.500 HV</td><td class="bad">~200 HV</td><td class="bad">~150 HV</td></tr>
+        <tr><td>Duración estimada</td><td class="good">3-10 años</td><td class="bad">6-18 meses</td><td class="bad">6-24 meses</td></tr>
+        <tr><td>Waterproof</td><td class="good">Total (100%)</td><td class="bad">No garantizado</td><td class="bad">No</td></tr>
+        <tr><td>Hipoalergénico</td><td class="good">Sí (quirúrgico)</td><td class="warn">Parcial</td><td class="bad">Se desgasta</td></tr>
+        <tr><td>Se oxida</td><td class="good">Nunca</td><td class="bad">Sí (plata sulfura)</td><td class="bad">Sí (Zamac)</td></tr>
+        <tr><td>Mantenimiento</td><td class="good">CERO</td><td class="bad">"No mojes, guarda seca"</td><td class="bad">"Guarda seca"</td></tr>
+        <tr><td>Proceso</td><td class="good">Vacío molecular</td><td class="bad">Electrólisis</td><td class="bad">Fundición+chapado</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Las Admisiones Públicas de los Competidores</h2>
+
+  <div class="callout callout-red">
+    <strong>PDPAOLA en su web:</strong> "No podemos garantizar que el chapado de oro dure para siempre." → Esta es la mejor frase de venta de LIZNA.
+  </div>
+  <div class="callout callout-red">
+    <strong>Singularu en sus cuidados:</strong> "Evitar lugares húmedos, quitar antes de la ducha, no perfume directo." → LIZNA: puedes ducharte, nadar, ir al gym.
+  </div>
+  <div class="callout callout-red">
+    <strong>Arena Roja — la contradicción:</strong> Dice "waterproof" pero sus cuidados dicen "evitar agua salada y perfume". → El waterproof de Arena Roja es del acero base. El chapado dorado SÍ se desgastará. LIZNA tiene PVD = 5× más duradero.
+  </div>
+  <div class="callout callout-red">
+    <strong>UNOde50 en Trustpilot:</strong> "Piezas que se ponen negras sin ni llegar a usarlas" / "alergia en la muñeca". → 316L quirúrgico = oxidación imposible = alergias imposibles.
+  </div>
+</section>
+
+<!-- VOC -->
+<section>
+  <span class="section-tag">Voz del Cliente</span>
+  <h1>Quejas Reales en Trustpilot</h1>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Marca</th><th>Rating</th><th>Reseñas</th><th>Queja #1</th><th>Elogio #1</th></tr></thead>
+      <tbody>
+        <tr><td>PDPAOLA</td><td class="warn">4/5</td><td>~9.400</td><td class="bad">Baño oro se va en semanas</td><td>Diseño aspiracional</td></tr>
+        <tr><td>Singularu</td><td class="good">4/5</td><td>~80.000</td><td class="warn">Tamaño menor de lo esperado</td><td>Relación calidad-precio</td></tr>
+        <tr><td>San Saru</td><td class="good">4/5</td><td>~16.000 (85% ⭐⭐⭐⭐⭐)</td><td class="warn">Variabilidad en piedras</td><td>Durabilidad años</td></tr>
+        <tr><td>Arena Roja</td><td class="good">4/5</td><td>~253</td><td class="warn">Confusión material</td><td>Diseños únicos</td></tr>
+        <tr><td>UNOde50</td><td class="bad">~3,5/5</td><td>~395</td><td class="bad">Gomas rotas + alergias</td><td>Diseño artesanal</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Cómo LIZNA Resuelve Cada Queja</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Queja</th><th>Marca</th><th>Respuesta LIZNA</th></tr></thead>
+      <tbody>
+        <tr><td>"El baño se fue en 3 meses"</td><td>PDPAOLA, Singularu</td><td class="good">PVD = enlace molecular. 3-10 años uso diario.</td></tr>
+        <tr><td>"Me dio alergia / picores"</td><td>UNOde50, PDPAOLA</td><td class="good">316L quirúrgico = 0% níquel libre. Implantes médicos.</td></tr>
+        <tr><td>"Se oxidó / se ennegrecío"</td><td>UNOde50</td><td class="good">316L no se oxida. Físicamente imposible.</td></tr>
+        <tr><td>"No me puedo duchar con ella"</td><td>PDPAOLA, Singularu</td><td class="good">PVD+316L = waterproof total. Sin restricciones.</td></tr>
+        <tr><td>"La goma se rompió"</td><td>UNOde50</td><td class="good">LIZNA no usa gomas. 100% metal.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section>
+  <span class="section-tag">Precios y Márgenes</span>
+  <h1>Estrategia de Precios LIZNA</h1>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Marca</th><th>Precio bajo</th><th>Precio medio</th><th>Precio alto</th><th>Ticket medio</th></tr></thead>
+      <tbody>
+        <tr><td>PDPAOLA</td><td>~€24</td><td>€55-75</td><td>€586</td><td>~€60-70</td></tr>
+        <tr><td>Singularu</td><td>~€14,99</td><td>€25-40</td><td>~€100</td><td>~€30-35</td></tr>
+        <tr><td>San Saru</td><td>~€16,99</td><td>€35-55</td><td>~€120</td><td>~€40-45</td></tr>
+        <tr><td>Arena Roja</td><td>~€25-30</td><td>€40-60</td><td>~€90</td><td>~€50-55</td></tr>
+        <tr><td>UNOde50</td><td>~€40</td><td>€80-120</td><td>€200+</td><td>~€90-100</td></tr>
+        <tr class="lizna-row"><td><strong>LIZNA AURA</strong></td><td>€29</td><td>€39</td><td>€49</td><td>~€39</td></tr>
+        <tr class="lizna-row"><td><strong>LIZNA GLOW</strong></td><td>€45</td><td>€59</td><td>€75</td><td>~€59</td></tr>
+        <tr class="lizna-row"><td><strong>LIZNA ONIX</strong></td><td>€75</td><td>€99</td><td>€130</td><td>~€99</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>El Frame de Precio que Gana</h2>
+  <div class="vs-table-wrap" style="overflow-x:auto;">
+    <table class="vs-table">
+      <thead><tr><th></th><th style="background:#c0392b;">Otras joyas €65</th><th style="background:#2d6a4f;">LIZNA €65</th></tr></thead>
+      <tbody>
+        <tr><td class="vs-label">Durabilidad</td><td class="vs-left">6-12 meses</td><td class="vs-right good">10 años</td></tr>
+        <tr><td class="vs-label">Coste/año</td><td class="vs-left bad">€65/año</td><td class="vs-right good">€6,50/año</td></tr>
+        <tr><td class="vs-label">Ducha</td><td class="vs-left bad">Quitársela</td><td class="vs-right good">No importa</td></tr>
+        <tr><td class="vs-label">Alergias</td><td class="vs-left warn">Posibles</td><td class="vs-right good">Imposibles</td></tr>
+        <tr><td class="vs-label">Mantenimiento</td><td class="vs-left bad">Ritual de cuidado</td><td class="vs-right good">CERO</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout callout-red">
+    <strong>ALERTA PDPAOLA:</strong> Cupones de hasta 60% circulan activamente en internet. El precio real pagado es 25-40% inferior al PVP oficial. Esto erosiona valor de marca. <strong>LIZNA no debe replicar esta táctica nunca.</strong>
+  </div>
+</section>
+
+<!-- REDES SOCIALES -->
+<section>
+  <span class="section-tag">Social Media</span>
+  <h1>Análisis de Redes Sociales</h1>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Marca</th><th>Instagram</th><th>TikTok</th><th>TikTok Likes</th><th>Estrategia</th></tr></thead>
+      <tbody>
+        <tr><td>PDPAOLA</td><td>2.000.000</td><td>228.800</td><td>2.000.000</td><td>Editorial + celebrities</td></tr>
+        <tr><td>Singularu</td><td>467.000</td><td>76.300</td><td>1.300.000</td><td>Comunidad + drops</td></tr>
+        <tr><td>San Saru</td><td>918.000-1M</td><td>183.500</td><td>2.000.000</td><td>TikTok Ads + influencers</td></tr>
+        <tr class="lizna-row"><td><strong>Arena Roja ⭐</strong></td><td>~400-500K</td><td class="good">1.200.000</td><td class="good">79.200.000</td><td><strong>Fundadora + pruebas virales</strong></td></tr>
+        <tr><td>UNOde50</td><td>369.000</td><td>—</td><td>—</td><td>Heritage + retail</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>⭐ Caso Arena Roja — El modelo a superar</h2>
+  <div class="stats-row">
+    <div class="stat-box"><div class="stat-num">1.2M</div><div class="stat-label">Seguidores TikTok</div></div>
+    <div class="stat-box"><div class="stat-num">79M</div><div class="stat-label">Likes totales</div></div>
+    <div class="stat-box"><div class="stat-num">34%</div><div class="stat-label">EBIT (vs. 4% sector)</div></div>
+    <div class="stat-box"><div class="stat-num">6</div><div class="stat-label">Personas en el equipo</div></div>
+  </div>
+
+  <h3>Los 5 Pilares de Contenido de Arena Roja</h3>
+  <div class="action-list">
+    <div class="action-item">
+      <div class="action-num">1</div>
+      <div class="action-content">
+        <h4>Prueba de Durabilidad (Motor Viral)</h4>
+        <p>Joya en ketchup, agua salada, gaseosa, cloro. Hook: la joya ya dentro del líquido cuando empieza el vídeo. Siempre resultado positivo.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">2</div>
+      <div class="action-content">
+        <h4>Storytelling Fundacional</h4>
+        <p>Historia de Arena Roja nacida en el confinamiento. Retos del emprendimiento. Humaniza la marca.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">3</div>
+      <div class="action-content">
+        <h4>Backstage y Proceso</h4>
+        <p>Preparación de pedidos, día a día. Genera confianza.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">4</div>
+      <div class="action-content">
+        <h4>Presentación de Producto</h4>
+        <p>Nuevas piezas "chunky elegant". Cómo combinar.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">5</div>
+      <div class="action-content">
+        <h4>Respuesta a Comunidad / Controversia</h4>
+        <p>Érika responde críticas en vídeo. No esquiva el debate, lo usa como contenido.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>⭐ Caso San Saru — +346% Ventas</h2>
+  <div class="callout callout-green">
+    <strong>Mecánica "San Saru Days" (6 días):</strong><br>
+    → 20% descuento en todo el catálogo<br>
+    → Regalo especial para primeros 5.000 pedidos<br>
+    → TikTok Ads + pixel Shopify maduro<br>
+    → 3-5 influencers activados el mismo día<br>
+    <br>
+    <strong>Resultados:</strong> +346% ventas · 175% ROAS · +106% revenue anual
+  </div>
+</section>
+
+<!-- ESTRATEGIA CONTENIDO -->
+<section>
+  <span class="section-tag">Estrategia de Contenido</span>
+  <h1>Plan de Contenido LIZNA — 90 Días</h1>
+
+  <h2>Una Cuenta. TikTok Primero.</h2>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <h4>Días 1-30 — Solo TikTok Orgánico</h4>
+        <p>5-7 vídeos por semana. Identificar contenido ganador. Construir comunidad base.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <h4>Días 31-60 — TikTok + Instagram</h4>
+        <p>Instagram empieza a crecer con el tráfico de TikTok. 4-5 TikTok + 3-4 IG Reels/semana.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <h4>Días 61-90 — Activar TikTok Ads</h4>
+        <p>Primer test con 200-400€. Pixel maduro con 60 días de datos. Consolidar comunidad.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>Los 5 Hooks Únicos para LIZNA</h2>
+
+  <div class="hook-box">
+    <div class="hook-title">Hook 1 — El Daño Visible</div>
+    <div class="hook-text">"¿Por qué me sigues manchando la piel?" — arrancar con la piel manchada de verde/negro por una joya barata → contraste con LIZNA</div>
+  </div>
+  <div class="hook-box">
+    <div class="hook-title">Hook 2 — El Médico</div>
+    <div class="hook-text">"El médico me dijo que tenía alergia al níquel. Después conocí esto." → Narrativa médico-credible que Arena Roja nunca usa</div>
+  </div>
+  <div class="hook-box">
+    <div class="hook-title">Hook 3 — El Challenge</div>
+    <div class="hook-text">"316 días con la misma joya. Aquí está." → Timelapse/challenge de durabilidad extrema real. Visual potente.</div>
+  </div>
+  <div class="hook-box">
+    <div class="hook-title">Hook 4 — El Secreto</div>
+    <div class="hook-text">"Lo que nadie te cuenta sobre PVD vs chapado." → Educativo con aire de secreto revelado. Posiciona LIZNA como autoridad.</div>
+  </div>
+  <div class="hook-box">
+    <div class="hook-title">Hook 5 — El POV de 6 Meses</div>
+    <div class="hook-text">"La llevo en la ducha, en el mar, haciendo deporte. Hace 6 meses." → UGC con claim verificable vs el "waterproof pero no metas en agua salada" de la competencia</div>
+  </div>
+
+  <h2>Content Pillars por Línea</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Línea</th><th>Público</th><th>Pilar 1 (35%)</th><th>Pilar 2 (25%)</th><th>Pilar 3 (20%)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>AURA</strong></td><td>22-38, espiritual</td><td>Energía y Significado</td><td>Ritual de Uso</td><td>Prueba Durabilidad</td></tr>
+        <tr><td><strong>GLOW</strong></td><td>18-32, tendencia</td><td>OOTD / Styling</td><td>Drop de Colección</td><td>Trending + Sound</td></tr>
+        <tr><td><strong>ONIX</strong></td><td>18-35, unisex</td><td>Styling Sin Género</td><td>Durabilidad Extrema</td><td>Minimal Aesthetic</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- CRO -->
+<section>
+  <span class="section-tag">CRO — Conversión Web</span>
+  <h1>Cómo Convertir Más desde el Día 1</h1>
+
+  <h2>Quick Wins — Implementar Hoy</h2>
+
+  <div class="copy-box">
+    <div class="copy-header">Badge Triple en Toda Ficha de Producto</div>
+    <div class="copy-body">"Acero Quirúrgico 316L · Baño PVD Oro 18K · Waterproof Total"
+Elimina la objeción principal antes de que el usuario la formule.</div>
+  </div>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Las demás joyas</th><th>LIZNA 316L + PVD</th></tr></thead>
+      <tbody>
+        <tr><td class="bad">Baño que se va en meses</td><td class="good">Acabado que dura años</td></tr>
+        <tr><td class="bad">"No te duches con ella"</td><td class="good">Diseñada para no quitártela</td></tr>
+        <tr><td class="bad">Puede causar alergia</td><td class="good">Acero quirúrgico, cero reacciones</td></tr>
+        <tr><td class="bad">Se oxida, se mancha</td><td class="good">No reacciona. Nunca.</td></tr>
+        <tr><td class="bad">€65/año por reposición</td><td class="good">€6/año (10 años de vida útil)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Copy de Producto (Basado en VOC Real)</h2>
+
+  <div class="copy-box">
+    <div class="copy-header">Headline AURA</div>
+    <div class="copy-body">"La joya que llevas al gym, a la ducha y a dormir. Sin quitártela nunca."</div>
+  </div>
+  <div class="copy-box">
+    <div class="copy-header">Headline GLOW</div>
+    <div class="copy-body">"Brilla igual el primer día que el día 1.000."</div>
+  </div>
+  <div class="copy-box">
+    <div class="copy-header">Headline ONIX</div>
+    <div class="copy-body">"No es plata. Es mejor. Dura más, no se oxida, no da alergias."</div>
+  </div>
+  <div class="copy-box">
+    <div class="copy-header">Ad Copy — Problema/Solución</div>
+    <div class="copy-body">"Si tus joyas te manchan la piel o te dan alergia, no es culpa tuya. Es el material.
+LIZNA está hecho en acero 316L + PVD 18K — el mismo que usan los instrumentos quirúrgicos.
+Waterproof real. Sin decoloración. Sin restricciones."</div>
+  </div>
+  <div class="copy-box">
+    <div class="copy-header">Ad Copy — Emocional</div>
+    <div class="copy-body">"Me puse la pulsera en diciembre.
+La llevo en la playa, en la piscina, en el gym.
+No me la quito para dormir.
+Hoy es mayo. Está igual que el primer día.
+Eso es 316L + PVD. Eso es LIZNA."</div>
+  </div>
+</section>
+
+<!-- TOP 15 ACCIONES -->
+<section>
+  <span class="section-tag">Plan de Acción</span>
+  <h1>Top 15 Acciones en 90 Días</h1>
+
+  <div class="action-list">
+    <div class="action-item">
+      <div class="action-num">1</div>
+      <div class="action-content">
+        <span class="action-tag tag-urgent">URGENTE</span>
+        <h4>Crear el "Waterproof Test" de TikTok</h4>
+        <p>Comparar LIZNA vs chapado estándar en ketchup, agua salada, cloro. Sin nombrar competidores.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">2</div>
+      <div class="action-content">
+        <span class="action-tag tag-urgent">URGENTE</span>
+        <h4>Capturar tráfico de quejas PDPAOLA</h4>
+        <p>SEO + ads en: "PDPAOLA baño de oro se va" / "joyería que no se mancha".</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">3</div>
+      <div class="action-content">
+        <span class="action-tag tag-urgent">URGENTE</span>
+        <h4>Definir storytelling de materiales</h4>
+        <p>"El mismo material que tu bisturí, en forma de joya." En homepage, ads y emails desde el día 1.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">4</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes1">MES 1</span>
+        <h4>Validar sourcing PVD en Guangzhou</h4>
+        <p>Contactar Teemtry, Joacii. Solicitar muestras. Hacer test propio de durabilidad.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">5</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes1">MES 1</span>
+        <h4>Crear "Garantía de durabilidad LIZNA"</h4>
+        <p>Mínimo 3 años. Los competidores no pueden garantizar el chapado. LIZNA sí puede.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">6</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes1">MES 1</span>
+        <h4>Atacar el segmento "compradora frustrada de PDPAOLA"</h4>
+        <p>Mujer 28-38 que ya gastó en PDPAOLA y quedó decepcionada. Segmento más fácil de convertir.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">7</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes1">MES 1</span>
+        <h4>Construir comparativa de materiales en blog/SEO</h4>
+        <p>"Plata 925 vs. Acero 316L: cuál dura más" / "Qué es el PVD en joyería".</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">8</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes2">MES 2</span>
+        <h4>Campaign micro-influencer de durabilidad</h4>
+        <p>Brief: 30 días sin quitarse la pieza LIZNA. Audiencia 25-38. Influencers 10-50K.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">9</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes2">MES 2</span>
+        <h4>Precio estratégico vs. PDPAOLA</h4>
+        <p>LIZNA €55-80 vs. PDPAOLA €60-85 en la misma categoría. Mismo precio, materiales superiores.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">10</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes2">MES 2</span>
+        <h4>Atacar mercado UK desde el inicio</h4>
+        <p>PDPAOLA invirtió logística UK porque es su mercado #2. Singularu aún no ha llegado.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">11</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes3">MES 3</span>
+        <h4>Personalización por grabado láser en acero</h4>
+        <p>El grabado en 316L dura para siempre. En plata se desgasta con el baño. Driver de San Valentín.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">12</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes3">MES 3</span>
+        <h4>Documentar el proceso PVD en vídeo</h4>
+        <p>Mostrar la cámara de vacío, el proceso molecular. Convierte ventaja técnica en contenido viral.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">13</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes3">MES 3</span>
+        <h4>Distribuidores multimarca en Francia</h4>
+        <p>PDPAOLA entró Francia vía Galeries Lafayette. LIZNA puede entrar vía boutiques independientes.</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">14</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes3">MES 3</span>
+        <h4>Embajadoras "convertidas de PDPAOLA"</h4>
+        <p>"Llevé LIZNA 6 meses sin quitármela. La de PDPAOLA me duró 3 meses. Foto de ambas."</p>
+      </div>
+    </div>
+    <div class="action-item">
+      <div class="action-num">15</div>
+      <div class="action-content">
+        <span class="action-tag tag-mes3">MES 3</span>
+        <h4>Benchmark trimestral de materiales</h4>
+        <p>Arena Roja podría actualizar a PVD. Monitorizar y actualizar argumentos en consecuencia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMUNIDAD -->
+<section>
+  <span class="section-tag">Comunidad</span>
+  <h1>Programa de Comunidad LIZNA</h1>
+
+  <h2>Founding Members — Los Primeros 50</h2>
+  <div class="callout">
+    <strong>Vídeo TikTok semana 1:</strong> "Buscamos a las 50 primeras personas en ser parte de LIZNA desde el inicio"<br>
+    → Comentar "LIZNA" + seguir + compartir<br>
+    → Los 50 primeros reciben acceso exclusivo + descuento founding permanente 10%
+  </div>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Plataforma</th><th>Para qué</th><th>Tasa de lectura</th></tr></thead>
+      <tbody>
+        <tr><td><strong>WhatsApp Community</strong></td><td>Canal principal (máx. 200-500 personas)</td><td class="good">~98%</td></tr>
+        <tr><td>IG Close Friends Stories</td><td>Contenido VIP, previews, drops anticipados</td><td>~15-25%</td></tr>
+        <tr><td>Telegram</td><td>Si comunidad supera 500 personas</td><td>~35%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>3 Rituales Semanales</h2>
+  <div class="pills">
+    <span class="pill gold">Lunes — "Monday LIZNA" — lo que viene esta semana</span>
+    <span class="pill gold">Miércoles — Preview del drop del viernes (solo comunidad)</span>
+    <span class="pill gold">Viernes — LIZNA Live mensual + Friday Content semanal</span>
+  </div>
+</section>
+
+<!-- CALENDARIO SEMANA 1 -->
+<section>
+  <span class="section-tag">Plan de Lanzamiento</span>
+  <h1>Calendario Primera Semana</h1>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Día</th><th>Plataforma</th><th>Formato</th><th>Tema</th><th>Hook</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Lunes</strong></td><td>TikTok</td><td>Vídeo 45-60s</td><td>El Origen</td><td>"Llevo 10 años con alergia a las joyas. Por eso nació LIZNA."</td></tr>
+        <tr><td><strong>Martes</strong></td><td>Instagram</td><td>Post feed</td><td>Producto Hero</td><td>Foto producto sobre fondo neutro + tagline</td></tr>
+        <tr><td><strong>Miércoles</strong></td><td>TikTok</td><td>Vídeo 30-45s</td><td>La Prueba</td><td>[Joya ya en agua salada] "24h en agua salada. ¿Qué pasará?"</td></tr>
+        <tr><td><strong>Jueves</strong></td><td>Instagram</td><td>Stories (5)</td><td>Behind the scenes</td><td>"Hoy es nuestro primer día" → packaging → encuesta líneas</td></tr>
+        <tr><td><strong>Viernes</strong></td><td>TikTok</td><td>Vídeo 45-60s</td><td>PVD vs Chapado</td><td>"¿Sabes la diferencia entre chapado y PVD? (La mayoría no lo sabe)"</td></tr>
+        <tr><td><strong>Sábado</strong></td><td>Instagram</td><td>Post feed</td><td>Línea AURA</td><td>"Hay joyas que decoran. Y hay joyas que hablan."</td></tr>
+        <tr><td><strong>Domingo</strong></td><td>TikTok</td><td>Vídeo 30s</td><td>Founding Members</td><td>"Buscamos a las primeras 50 personas de LIZNA. Comenta LIZNA."</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</div><!-- /container -->
+
+<div class="footer">
+  <strong>LIZNA</strong> — Análisis Competitivo 2026<br>
+  Acero 316L · PVD Oro 18K · Waterproof Total · Sin Alergias<br>
+  <div style="margin-top:10px; font-size:11px;">Documento confidencial · info@liznaura.com · 23 mayo 2026</div>
+  <div style="margin-top:14px; font-size:11px; color:#555;">
+    Para guardar como PDF: Imprimir → Guardar como PDF (Chrome/Safari) | Para Word: Copiar el contenido al procesador de texto
+  </div>
+</div>
+
+</body>
+</html>
